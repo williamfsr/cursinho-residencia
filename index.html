@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Modular Med</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/crimson-600.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<script>
+/* Sempre abre no tema claro. O escuro vale só para esta sessão, a menos que "manter o tema" esteja ligado em Ajustes. */
+(function () {
+  var t = 'light';
+  try { t = sessionStorage.getItem('mm_theme') || localStorage.getItem('mm_theme_keep') || 'light'; } catch (e) { }
+  if (t !== 'dark') t = 'light';
+  document.documentElement.dataset.theme = t;
+  var m = document.querySelector('meta[name=theme-color]'); if (m) m.content = t === 'dark' ? '#000000' : '#ffffff';
+})();
+</script>
+</head>
+<body>
+<div id="app"><div class="lock"><p class="muted">Carregando…</p></div></div>
+<noscript>Este app precisa de JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

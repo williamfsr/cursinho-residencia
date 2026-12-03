@@ -1,0 +1,4 @@
+Fontes incluídas (uso offline), ambas sob a SIL Open Font License 1.1:
+  - Inter (Rasmus Andersson e colaboradores) — texto da interface.   Licença: OFL-Inter-copyright.txt
+  - Crimson Text (Sebastian Kosch) — títulos, números e notas.        Licença: OFL-CrimsonText.txt
+Os arquivos .woff são subconjuntos (latim, pontuação, setas e letras gregas) gerados dos originais.
