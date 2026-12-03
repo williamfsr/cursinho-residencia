@@ -1,0 +1,6 @@
+Opcional: para o torrent funcionar sem depender de CDN, coloque aqui o arquivo
+  webtorrent.min.js   (WebTorrent 1.9.7, build para navegador)
+Fonte: https://cdn.jsdelivr.net/npm/webtorrent@1.9.7/webtorrent.min.js
+O app tenta primeiro vendor/webtorrent.min.js e, se não existir, usa o endereço acima.
+O script roda dentro de um iframe isolado (sandbox) e não enxerga suas notas, livros ou progresso.
+Depois de adicionar o arquivo, aumente VERSION em sw.js (e inclua o arquivo na lista SHELL) para o modo offline guardá-lo.
