@@ -1,0 +1,512 @@
+@ CM|62|1
+Paciente de 48 anos, obeso, com HbA1c de 8,4% recém-diagnosticado com diabetes tipo 2, sem doença cardiovascular ou renal. Qual o fármaco de primeira linha?
+A) Glibenclamida
+B) Metformina
+C) Insulina NPH isolada
+D) Acarbose
+= B
+> Metformina é a primeira escolha (eficaz, barata, sem hipoglicemia, neutra no peso), associada a mudanças de estilo de vida. Em presença de DCV aterosclerótica, IC ou DRC, associa-se iSGLT2 ou arGLP-1 independentemente da HbA1c.
+
+@ CM|62|2
+Qual dos critérios abaixo é diagnóstico de diabetes mellitus?
+A) Glicemia de jejum de 110 mg/dL
+B) Glicemia 2 h após TOTG de 75 g ≥ 200 mg/dL
+C) HbA1c de 6,0%
+D) Glicemia casual de 140 mg/dL
+= B
+> Diagnóstico: jejum ≥ 126, TOTG 2 h ≥ 200, HbA1c ≥ 6,5% ou glicemia ao acaso ≥ 200 com sintomas. Jejum entre 100–125 e HbA1c 5,7–6,4% definem pré-diabetes.
+
+@ CM|64|3
+Paciente com cetoacidose diabética grave, pH 7,05, glicemia 520 mg/dL e K⁺ de 2,8 mEq/L. Qual a conduta correta?
+A) Iniciar insulina regular imediatamente
+B) Repor potássio e adiar a insulina até K⁺ ≥ 3,3 mEq/L
+C) Bicarbonato de sódio em bolus
+D) Suspender a hidratação
+= B
+> Insulina com K⁺ < 3,3 mEq/L pode levar a arritmia e parada por hipocalemia grave. Hidratação com solução salina, reposição de K⁺ e insulina regular IV (0,1 U/kg/h) após K ≥ 3,3. Bicarbonato apenas se pH < 6,9.
+
+@ CM|66|2
+Qual o rastreamento de nefropatia diabética recomendado em paciente com diabetes tipo 2 recém-diagnosticado?
+A) Relação albumina/creatinina urinária e creatinina com TFG estimada ao diagnóstico e anualmente
+B) Apenas ultrassonografia renal
+C) Biópsia renal anual
+D) Apenas urina tipo 1
+= A
+> No DM2, o rastreamento começa no diagnóstico; no DM1, após 5 anos de doença. Albuminúria persistente (> 30 mg/g em 2 de 3 amostras) ou TFG < 60 definem DRD.
+
+@ CM|67|1
+Mulher de 40 anos com cansaço, ganho de peso, constipação, TSH de 18 mUI/L e T4 livre baixo. Qual a causa mais comum e a conduta?
+A) Tireoidite de Hashimoto; levotiroxina
+B) Doença de Graves; metimazol
+C) Tireoidite subaguda; AINE
+D) Adenoma hipofisário; cabergolina
+= A
+> Hipotireoidismo primário por tireoidite autoimune (anti-TPO) é a principal causa em áreas com iodo suficiente. Tratamento com levotiroxina em jejum, controle do TSH após 6–8 semanas.
+
+@ CM|68|2
+Mulher de 32 anos com emagrecimento, tremor, exoftalmia e bócio difuso, TSH suprimido, T4L elevado e captação difusa elevada na cintilografia. Qual o diagnóstico e o tratamento inicial?
+A) Doença de Graves; metimazol e betabloqueador para sintomas
+B) Tireoidite subaguda; corticoide
+C) Adenoma tóxico; iodo radioativo imediato
+D) Tireoidite de Hashimoto; levotiroxina
+= A
+> A doença de Graves é autoimune (anti-TRAb), com oftalmopatia e mixedema pré-tibial; tratam-se com tionamidas (metimazol; PTU no 1º trimestre da gestação), betabloqueador para sintomas e, se recidiva, iodo radioativo ou cirurgia.
+
+@ CM|69|2
+Paciente com nódulo tireoidiano de 2 cm sólido e hipoecogênico, TSH normal. Qual a conduta?
+A) Cintilografia imediata e cirurgia
+B) PAAF orientada por ultrassonografia, conforme classificação de risco (TI-RADS)
+C) Apenas observação anual
+D) Levotiroxina supressiva
+= B
+> TSH normal/alto + nódulo suspeito → PAAF. TSH suprimido sugere nódulo funcionante e indica cintilografia. O carcinoma papilífero é o mais comum; o medular se associa a calcitonina elevada e MEN 2.
+
+@ CM|70|2
+Paciente com crise de cefaleia, sudorese e palpitações com picos hipertensivos e massa adrenal. Qual o teste inicial e o cuidado pré-operatório fundamental?
+A) Metanefrinas plasmáticas/urinárias; bloqueio alfa-adrenérgico antes do betabloqueador
+B) Cortisol salivar; betabloqueador isolado
+C) Relação aldosterona/renina; espironolactona
+D) ACTH; dexametasona
+= A
+> Feocromocitoma: dosagem de metanefrinas; preparo com alfa-bloqueio (fenoxibenzamina ou doxazosina) por 10–14 dias e só depois betabloqueio, evitando crise hipertensiva por vasoconstrição alfa sem oposição.
+
+@ CM|70|3
+Paciente com hipotensão refratária, hiponatremia, hipercalemia, hipoglicemia e hiperpigmentação cutânea. Qual a causa e o tratamento da crise?
+A) Insuficiência adrenal primária; hidrocortisona endovenosa e hidratação
+B) Síndrome de Cushing; cetoconazol
+C) Feocromocitoma; fentolamina
+D) Hiperaldosteronismo; espironolactona
+= A
+> Doença de Addison: deficiência de cortisol e aldosterona (hipercalemia) com ACTH elevado (hiperpigmentação). A crise adrenal exige hidrocortisona 100 mg IV, solução salina e glicose, sem esperar confirmação.
+
+@ CM|72|2
+Mulher de 65 anos, pós-menopausa, com T-score de −2,8 na densitometria do fêmur. Qual o diagnóstico e tratamento de primeira linha?
+A) Osteoporose; bisfosfonato (alendronato) com cálcio e vitamina D
+B) Osteopenia; apenas exercício
+C) Osteomalácia; calcitriol
+D) Normal; repetir em 5 anos
+= A
+> T-score ≤ −2,5 define osteoporose (OMS); fratura de fragilidade também a define. Bisfosfonatos orais são primeira linha; denosumabe e teriparatida em casos selecionados.
+
+@ CM|75|1
+Mulher de 30 anos com menorragia, fadiga, microcitose, ferritina de 8 ng/mL e RDW elevado. Qual a conduta?
+A) Ferro oral e investigação da causa do sangramento
+B) Transfusão de hemácias
+C) Vitamina B12
+D) Eletroforese de hemoglobina como primeira conduta
+= A
+> Ferritina < 30 ng/mL confirma deficiência de ferro. Trata-se a causa e repõe-se ferro (cerca de 120–200 mg de Fe elementar/dia). Na talassemia, a ferritina é normal e o RDW é normal; na anemia de doença crônica, a ferritina é normal ou alta.
+
+@ CM|76|2
+Paciente de 60 anos com glossite, parestesias em membros e anemia macrocítica, com anticorpos anti-fator intrínseco positivos. Qual a conduta mais adequada?
+A) Ácido fólico isolado
+B) Reposição de vitamina B12 por via intramuscular (ou dose alta oral)
+C) Ferro endovenoso
+D) Corticoide
+= B
+> Anemia perniciosa: reposição de B12. Dar só ácido fólico pode corrigir a anemia mas agravar a neuropatia (degeneração combinada subaguda).
+
+@ CM|78|2
+Paciente com leucocitose, esplenomegalia e achado do cromossomo Philadelphia t(9;22). Qual o tratamento de escolha?
+A) Quimioterapia com ATRA
+B) Inibidor de tirosina quinase (imatinibe)
+C) R-CHOP
+D) Transplante imediato em todos os casos
+= B
+> LMC: BCR-ABL; imatinibe mudou a história natural da doença. ATRA é para a LMA promielocítica t(15;17); R-CHOP, para o linfoma difuso de grandes células B.
+
+@ CM|78|3
+Paciente com sangramento difuso, coagulopatia e blastos com bastonetes de Auer em "feixe". Qual a conduta imediata?
+A) Aguardar a citogenética para iniciar tratamento
+B) Iniciar ATRA imediatamente associado a suporte transfusional
+C) Esplenectomia
+D) Apenas transfusão de plaquetas e observação
+= B
+> Suspeita de leucemia promielocítica aguda (M3, t(15;17), PML-RARA): emergência hematológica com CIVD e hiperfibrinólise; iniciar ATRA (e trióxido de arsênio) sem esperar a confirmação.
+
+@ CM|79|2
+Homem de 25 anos com linfonodomegalia cervical indolor, sudorese noturna e células de Reed-Sternberg na biópsia. Qual o diagnóstico?
+A) Linfoma de Hodgkin
+B) Linfoma de Burkitt
+C) Leucemia linfoide crônica
+D) Mononucleose
+= A
+> Células de Reed-Sternberg (CD15+/CD30+) caracterizam o linfoma de Hodgkin, com distribuição etária bimodal; esquema ABVD. O Burkitt tem aspecto de "céu estrelado" e t(8;14).
+
+@ CM|81|2
+Criança de 4 anos com petéquias 2 semanas após infecção viral, sem sangramento ativo; plaquetas 18.000/mm³ e restante do hemograma normal. Qual a melhor conduta?
+A) Esplenectomia imediata
+B) Observação, ou corticoide/imunoglobulina se sangramento significativo
+C) Transfusão profilática de plaquetas
+D) Quimioterapia
+= B
+> PTI aguda da infância costuma ser autolimitada; trata-se com observação, e com corticoide ou imunoglobulina se sangramento relevante ou plaquetas muito baixas. Evita-se transfundir plaquetas sem sangramento grave.
+
+@ CM|81|3
+Mulher com febre, anemia hemolítica microangiopática, plaquetopenia, alteração neurológica e insuficiência renal. Qual o tratamento de escolha?
+A) Transfusão de plaquetas
+B) Plasmaférese com reposição de plasma
+C) Esplenectomia
+D) Heparina plena
+= B
+> A púrpura trombocitopênica trombótica (deficiência de ADAMTS13) é emergência; plasmaférese reduz mortalidade de >90% para <20%. Plaquetas são contraindicadas por poderem formar novos trombos.
+
+@ CM|82|2
+Paciente em uso de varfarina com INR de 9 e sangramento maior ativo. Qual a conduta?
+A) Apenas suspender a varfarina
+B) Vitamina K endovenosa e complexo protrombínico (ou plasma fresco)
+C) Apenas vitamina K oral
+D) Heparina
+= B
+> Sangramento grave com INR elevado: reversão imediata com complexo protrombínico (preferível) ou plasma fresco, mais vitamina K IV para efeito sustentado.
+
+@ CM|83|2
+Cerca de 20 minutos após o início da transfusão de concentrado de hemácias, o paciente apresenta febre, dor lombar, hipotensão e hemoglobinúria. Qual a conduta inicial?
+A) Reduzir a velocidade e continuar
+B) Interromper a transfusão, manter acesso com solução salina e notificar o banco de sangue
+C) Administrar apenas paracetamol e prosseguir
+D) Trocar a bolsa por outra do mesmo lote
+= B
+> Reação hemolítica aguda (incompatibilidade ABO): parar imediatamente, manter volume e diurese, checar identificação, notificar e investigar (Coombs direto, hemólise). Febre isolada leve (reação febril não hemolítica) tem manejo diferente.
+
+@ CM|84|2
+Paciente em quimioterapia, neutrófilos 300/mm³, temperatura de 38,5 °C. Qual a conduta?
+A) Aguardar hemoculturas
+B) Antibiótico de amplo espectro antipseudomonas (ex.: cefepima ou piperacilina-tazobactam) na primeira hora
+C) Apenas antitérmico
+D) Antifúngico profilático isolado
+= B
+> Neutropenia febril é emergência: coletar culturas e iniciar o antibiótico empírico em até 60 minutos. Cobre-se Pseudomonas; vancomicina se foco de pele/cateter, instabilidade ou MRSA.
+
+@ CM|86|2
+Qual o momento adequado de iniciar a terapia antirretroviral em pessoa vivendo com HIV, segundo o Ministério da Saúde?
+A) Apenas quando CD4 < 200
+B) Imediatamente após o diagnóstico, independentemente do CD4
+C) Apenas após a primeira infecção oportunista
+D) Quando a carga viral superar 100.000
+= B
+> Início de TARV para todos, o mais precoce possível. O esquema preferencial inicial é tenofovir + lamivudina + dolutegravir. Atenção às infecções oportunistas (TB e criptococose meníngea): adiar a TARV em situações específicas.
+
+@ CM|87|2
+Paciente com HIV, CD4 de 50, apresenta febre, tosse seca, dispneia progressiva, LDH elevado e infiltrado intersticial bilateral. Qual o tratamento?
+A) Sulfametoxazol-trimetoprima em dose alta, com corticoide se hipoxemia grave (PaO₂ < 70 mmHg)
+B) Amoxicilina-clavulanato
+C) Anfotericina B
+D) Isoniazida
+= A
+> Pneumocistose (Pneumocystis jirovecii): SMX-TMP por 21 dias, prednisona se PaO₂ < 70 mmHg. Profilaxia primária com SMX-TMP quando CD4 < 200.
+
+@ CM|87|3
+Paciente com HIV e múltiplas lesões cerebrais com realce em anel na tomografia, cefaleia e déficit focal. Qual a conduta empírica?
+A) Tratar toxoplasmose cerebral (sulfadiazina + pirimetamina ou SMX-TMP) e reavaliar em 2 semanas
+B) Biópsia cerebral imediata em todos os casos
+C) Radioterapia de crânio
+D) Aciclovir
+= A
+> Toxoplasmose é a causa mais comum de lesão cerebral expansiva no HIV avançado. Resposta clínica em 10–14 dias confirma; sem resposta, considerar linfoma primário do SNC (biópsia).
+
+@ CM|88|1
+Qual o esquema padrão para tuberculose pulmonar sensível, em adulto, no Brasil?
+A) Rifampicina + isoniazida + pirazinamida + etambutol por 2 meses, seguido de rifampicina + isoniazida por 4 meses
+B) Rifampicina e isoniazida por 9 meses
+C) Estreptomicina e etambutol por 12 meses
+D) Isoniazida isolada por 6 meses
+= A
+> Esquema básico: 2 RHZE + 4 RH. Na meníngea e osteoarticular, mantém-se a fase de manutenção por 10 meses (12 meses totais), com corticoide na meníngea. Sempre oferecer testagem para HIV.
+
+@ CM|88|2
+Paciente em tratamento de TB (RHZE) apresenta icterícia e aumento de transaminases em 6 vezes o limite superior com náuseas. Qual a conduta?
+A) Manter o esquema e observar
+B) Suspender o esquema e reintroduzir sequencialmente após a normalização
+C) Associar corticoide
+D) Trocar por interferon
+= B
+> Hepatotoxicidade: suspender quando AST/ALT > 5× o limite (ou > 3× com sintomas); reintroduzir um fármaco por vez após normalizar, ou usar esquema alternativo com menor hepatotoxicidade.
+
+@ CM|89|1
+Paciente com cancro duro indolor genital e VDRL de 1:64 positivo; sem história prévia. Qual o tratamento?
+A) Penicilina benzatina 2,4 milhões UI IM, dose única
+B) Azitromicina 1 g, dose única
+C) Ceftriaxona 500 mg IM por 3 dias
+D) Doxiciclina por 28 dias
+= A
+> Sífilis primária/secundária/latente recente (< 1 ano): penicilina G benzatina 2,4 milhões UI dose única. Latente tardia ou de duração ignorada: 3 doses semanais (7,2 milhões UI). Controle com VDRL trimestral.
+
+@ CM|89|3
+Qual o tratamento da neurossífilis?
+A) Penicilina benzatina em dose única
+B) Penicilina cristalina endovenosa por 14 dias
+C) Doxiciclina por 7 dias
+D) Ceftriaxona 500 mg IM
+= B
+> Neurossífilis: penicilina G cristalina IV (18–24 milhões UI/dia) por 10–14 dias. A benzatina não atinge níveis liquóricos adequados.
+
+@ CM|90|2
+Paciente com úlcera genital dolorosa de base suja e linfonodomegalia inguinal supurativa. Qual o agente?
+A) Treponema pallidum
+B) Haemophilus ducreyi (cancro mole)
+C) Klebsiella granulomatis
+D) Herpesvírus
+= B
+> Cancro mole: úlceras múltiplas, dolorosas, de bordas irregulares e base purulenta; tratamento com azitromicina 1 g VO dose única ou ceftriaxona. Sífilis primária causa úlcera indolor de base limpa.
+
+@ CM|91|2
+Homem de 35 anos, dengue há 4 dias, apresenta dor abdominal intensa, vômitos persistentes, hematócrito aumentado em 20% e queda de plaquetas. Qual o grupo e a conduta?
+A) Grupo A; hidratação oral e retorno
+B) Grupo C (sinais de alarme); internação e hidratação venosa com reavaliação do hematócrito
+C) Grupo B; alta
+D) Grupo D; corticoide
+= B
+> Dor abdominal intensa, vômitos persistentes, hemoconcentração e plaquetopenia são sinais de alarme: grupo C, iniciar reposição IV imediata (10 mL/kg na 1ª hora) e reavaliar. Evitar AAS e AINEs. Choque = grupo D.
+
+@ CM|93|3
+Criança de 3 anos com febre prolongada, hepatoesplenomegalia, pancitopenia e rK39 positivo. Qual o tratamento de escolha?
+A) Anfotericina B lipossomal
+B) Praziquantel
+C) Benznidazol
+D) Metronidazol
+= A
+> Leishmaniose visceral: anfotericina B lipossomal é a primeira escolha no Brasil. O diagnóstico é parasitológico (aspirado de medula) ou sorológico (rK39).
+
+@ CM|94|2
+Paciente com doença de Chagas crônica apresenta síncope. Qual alteração eletrocardiográfica é mais característica?
+A) Bloqueio de ramo direito associado a hemibloqueio anterior esquerdo
+B) Supra de ST difuso
+C) Onda delta
+D) Fibrilação atrial de resposta lenta como achado único
+= A
+> A cardiopatia chagásica crônica cursa com BRD + HBAE, arritmias ventriculares, aneurisma apical e IC. Formas digestivas: megaesôfago e megacólon. O tratamento etiológico (benznidazol) é indicado na fase aguda.
+
+@ CM|96|2
+Trabalhador exposto a enchente apresenta febre, mialgia intensa em panturrilhas, icterícia rubínica, insuficiência renal e hemorragia pulmonar. Qual o diagnóstico e o tratamento?
+A) Leptospirose (síndrome de Weil); penicilina/ceftriaxona e suporte
+B) Hepatite A; sintomáticos
+C) Dengue; apenas hidratação
+D) Malária; cloroquina
+= A
+> Leptospirose grave: ceftriaxona ou penicilina cristalina, hemodiálise se necessário e suporte ventilatório. Doxiciclina para formas leves. Início precoce é crucial.
+
+@ CM|98|2
+Paciente com mais de 5 lesões de pele hipocrômicas com perda de sensibilidade e espessamento de nervo ulnar. Qual a classificação operacional e o esquema?
+A) Multibacilar; poliquimioterapia com rifampicina, dapsona e clofazimina por 12 meses
+B) Paucibacilar; dose única de ROM
+C) Multibacilar; apenas dapsona por 6 meses
+D) Paucibacilar; rifampicina por 1 mês
+= A
+> Operacionalmente, paucibacilar tem ≤ 5 lesões (PQT 6 doses) e multibacilar > 5 lesões ou baciloscopia positiva (PQT 12 doses). Reação tipo 2 (eritema nodoso hansênico) trata-se com prednisona ou talidomida.
+
+@ CM|99|2
+Adulto jovem com febre, rigidez de nuca, petéquias e rebaixamento do sensório. LCR: turvo, 3.000 células (95% neutrófilos), glicose baixa e proteína elevada. Qual a conduta imediata?
+A) Ceftriaxona imediata associada a dexametasona, sem esperar o resultado de culturas
+B) Aguardar cultura para iniciar antibiótico
+C) Apenas aciclovir
+D) Anfotericina B
+= A
+> Meningite bacteriana é emergência: coletar hemoculturas e iniciar antibiótico em até 1 hora. Dexametasona antes/junto da primeira dose reduz sequelas. Para meningococo: quimioprofilaxia dos contatos com rifampicina.
+
+@ CM|100|2
+Paciente com pneumonia, PA 80/40 mmHg, lactato de 5 mmol/L, após 30 mL/kg de cristaloide ainda hipotenso. Qual o vasopressor de escolha?
+A) Dopamina
+B) Noradrenalina
+C) Dobutamina
+D) Fenilefrina isolada
+= B
+> Choque séptico: noradrenalina é o vasopressor de primeira linha (meta PAM ≥ 65 mmHg), com vasopressina como adjuvante e corticoide (hidrocortisona) se refratário. Antibiótico em até 1 hora.
+
+@ CM|103|2
+Paciente com dor e eritema intensos em coxa, crepitação, bolhas hemorrágicas, hipotensão e dor desproporcional ao exame. Qual a conduta?
+A) Antibiótico oral e observação
+B) Desbridamento cirúrgico urgente e antibióticos de amplo espectro
+C) Compressas mornas
+D) Apenas drenagem percutânea
+= B
+> Fasciite necrosante: emergência cirúrgica; a mortalidade depende do tempo até o desbridamento. Antibióticos amplos (cobertura de Gram-positivos, negativos, anaeróbios e clindamicina para inibir toxinas).
+
+@ CM|109|2
+Paciente com ferimento corto-contuso profundo e sujo em pé, tem esquema primário completo de vacina antitetânica (3 doses); a última dose foi há 12 anos. Qual a profilaxia?
+A) Reforço com dT, sem necessidade de imunoglobulina antitetânica
+B) Apenas limpeza local
+C) Reiniciar o esquema e administrar imunoglobulina antitetânica
+D) Apenas antibiótico
+= A
+> Esquema completo (≥ 3 doses) e ferimento de alto risco: reforço com dT se a última dose foi há mais de 5 anos (ferimentos de baixo risco: mais de 10 anos). A imunoglobulina (SAT/IGHAT) é indicada em ferimento de alto risco quando o esquema é incompleto (< 3 doses) ou desconhecido, associada ao início/continuação da vacinação.
+
+@ CM|110|2
+Mulher de 45 anos com poliartrite simétrica de mãos (MCF, IFP), rigidez matinal de 90 minutos e anti-CCP positivo. Qual o tratamento de primeira linha?
+A) Metotrexato como DMARD sintético convencional
+B) Corticoide em dose alta como monoterapia crônica
+C) Apenas AINE
+D) Colchicina
+= A
+> Artrite reumatoide: iniciar DMARD precocemente (metotrexato, com ácido fólico). Poupa as IFD, ao contrário da osteoartrite nodal. AINEs e corticoides são ponte sintomática.
+
+@ CM|111|2
+Mulher de 28 anos com artrite, fotossensibilidade, proteinúria e FAN positivo. Qual anticorpo é mais específico para LES?
+A) Anti-dsDNA e anti-Sm
+B) Anti-CCP
+C) Anti-centrômero
+D) Anti-Jo1
+= A
+> Anti-dsDNA (associado à nefrite e atividade, com consumo de C3/C4) e anti-Sm são específicos. FAN é sensível, mas não específico. Hidroxicloroquina é indicada para todos os pacientes com LES.
+
+@ CM|113|1
+Homem de 50 anos com monoartrite aguda do hálux. O líquido sinovial mostra cristais em forma de agulha com birrefringência negativa. Qual o tratamento da crise?
+A) Alopurinol em dose de ataque
+B) AINE, colchicina ou corticoide
+C) Antibiótico empírico
+D) Imobilização cirúrgica
+= B
+> Gota: cristais de urato monossódico (birrefringência negativa). Tratar a crise com AINE, colchicina ou corticoide; hipouricemiante (alopurinol) só após a resolução, de forma contínua, com profilaxia da crise.
+
+@ CM|114|2
+Mulher de 72 anos com cefaleia temporal recente, claudicação de mandíbula, VHS de 100 mm/h e alteração visual transitória. Qual a conduta?
+A) Aguardar a biópsia para iniciar tratamento
+B) Prednisona em dose alta imediatamente, seguida de biópsia de artéria temporal
+C) Apenas AINE
+D) Antibiótico
+= B
+> Arterite de células gigantes: risco de cegueira permanente; corticoide imediato (não esperar a biópsia). A biópsia pode ser feita até 2 semanas depois e é positiva com lesões salteadas.
+
+@ CM|119|1
+Homem de 62 anos com hemiparesia direita e afasia há 2 horas. TC de crânio sem sangramento, PA de 170/95 mmHg, sem contraindicações. Qual a conduta?
+A) Trombólise endovenosa com alteplase
+B) Anticoagulação plena imediata
+C) Reduzir a PA para 120/80 antes de qualquer decisão
+D) Aguardar RM em 24 horas
+= A
+> AVC isquêmico na janela de 4,5 h: alteplase IV se PA < 185/110 mmHg e sem contraindicação. Considerar trombectomia mecânica em oclusão de grande vaso (até 24 h em casos selecionados). AAS após 24 h da trombólise.
+
+@ CM|120|2
+Mulher de 45 anos com cefaleia súbita e intensa ("a pior da vida") e rigidez de nuca. TC de crânio sem contraste normal, 4 horas após o início. Qual a conduta?
+A) Alta com analgésico
+B) Angiotomografia/angiografia; punção lombar se persistir a suspeita e a TC for negativa
+C) Apenas RM em 1 semana
+D) Anticoagulação
+= B
+> TC nas primeiras 6 horas tem quase 100% de sensibilidade para HSA, mas, se for negativa e a suspeita for alta, completa-se com punção lombar (xantocromia) e angiografia. Tratamento: nimodipina e oclusão do aneurisma; o vasoespasmo ocorre do 4º ao 14º dia.
+
+@ CM|121|2
+Mulher de 30 anos com crises de cefaleia pulsátil unilateral, fotofobia e náuseas, com 6 crises mensais incapacitantes. Qual a melhor conduta?
+A) Tratamento agudo com triptano e profilaxia (propranolol, amitriptilina ou topiramato)
+B) Opioide diário
+C) Cirurgia
+D) Apenas repouso
+= A
+> Enxaqueca frequente: triptano + AINE na crise e profilaxia quando ≥ 4 crises/mês ou incapacitantes. Cefaleia em salvas: oxigênio 100% e sumatriptano subcutâneo; profilaxia com verapamil.
+
+@ CM|122|3
+Paciente em crise convulsiva generalizada há 10 minutos, sem resposta a 2 mg de lorazepam. Qual o próximo passo?
+A) Observar
+B) Segunda dose de benzodiazepínico e fármaco de segunda linha (fenitoína, valproato ou levetiracetam)
+C) Alta
+D) Apenas oxigênio
+= B
+> Estado de mal epiléptico (> 5 minutos): benzodiazepínico IV/IM (midazolam), segunda linha (fenitoína, fenobarbital, valproato, levetiracetam) e, se refratário, anestésicos em UTI. Corrigir glicemia e causas.
+
+@ CM|124|2
+Idoso com alucinações visuais bem formadas, flutuação cognitiva e parkinsonismo leve. Qual o diagnóstico mais provável?
+A) Doença de Alzheimer
+B) Demência com corpos de Lewy
+C) Demência frontotemporal
+D) Hidrocefalia de pressão normal
+= B
+> Demência com corpos de Lewy: flutuação, alucinações visuais, parkinsonismo, distúrbio comportamental do sono REM e sensibilidade a neurolépticos. Hidrocefalia de pressão normal: tríade de marcha magnética, demência e incontinência urinária.
+
+@ CM|127|2
+Homem de 40 anos, uma semana após diarreia, apresenta fraqueza ascendente simétrica, arreflexia e dissociação albuminocitológica no líquor. Qual o tratamento?
+A) Imunoglobulina IV ou plasmaférese, com vigilância respiratória
+B) Corticoide em dose alta isolada
+C) Piridostigmina
+D) Apenas fisioterapia
+= A
+> Síndrome de Guillain-Barré (Campylobacter jejuni como gatilho): IGIV ou plasmaférese; monitorar capacidade vital (indicação de intubação com CV < 20 mL/kg ou queda rápida) e disautonomia.
+
+@ CM|127|3
+Mulher de 28 anos com ptose e diplopia vespertinas, que pioram com esforço e melhoram com repouso. Qual o tratamento sintomático e o exame de imagem?
+A) Piridostigmina; TC de tórax para pesquisar timoma
+B) Corticoide; RM de encéfalo
+C) Imunoglobulina; ultrassom
+D) Levodopa; PET
+= A
+> Miastenia gravis (anti-receptor de acetilcolina): inibidores de colinesterase, imunossupressão e timectomia se timoma ou nos jovens. Pesquisar timoma com TC de mediastino.
+
+@ CM|129|2
+Idoso internado, previamente lúcido, apresenta flutuação do nível de consciência e desatenção há um dia, após início de nova medicação. Qual o diagnóstico e a conduta?
+A) Demência; iniciar donepezila
+B) Delirium; investigar e tratar a causa, suspender fármacos precipitantes, medidas não farmacológicas
+C) Depressão; antidepressivo
+D) Esquizofrenia; neuroléptico em dose alta
+= B
+> Delirium é de início agudo, com curso flutuante e déficit de atenção; sempre há causa orgânica (infecção, drogas, distúrbio metabólico). Haloperidol em dose baixa apenas se agitação de risco.
+
+@ CM|140|3
+Adolescente após ingestão de 30 comprimidos de paracetamol (750 mg) há 5 horas, assintomático. Qual a conduta?
+A) Dosar paracetamolemia a partir de 4 horas e iniciar N-acetilcisteína conforme o nomograma de Rumack-Matthew
+B) Alta sem investigação
+C) Apenas lavagem gástrica
+D) Flumazenil
+= A
+> A intoxicação por paracetamol é inicialmente assintomática. NAC é o antídoto, ideal em até 8 h. O nomograma é aplicado com a dosagem entre 4 e 24 h após a ingestão aguda; carvão ativado pode ser útil na 1ª hora.
+
+@ CM|140|3
+Trabalhador rural com miose, sialorreia, broncorreia, fasciculações e bradicardia. Qual o antídoto?
+A) Atropina em doses repetidas e pralidoxima
+B) Naloxona
+C) Flumazenil
+D) N-acetilcisteína
+= A
+> Intoxicação por organofosforado/carbamato: síndrome colinérgica; atropina até secar secreções (alvo de ressecação brônquica) e pralidoxima (reativador da colinesterase, para organofosforados). Descontaminação e proteção da equipe.
+
+@ CM|141|1
+Durante a RCP em adulto, qual a frequência e a profundidade recomendadas para as compressões torácicas?
+A) 100 a 120 por minuto, profundidade de 5 a 6 cm
+B) 60 a 80 por minuto, 2 a 3 cm
+C) 140 por minuto, 7 cm
+D) 80 por minuto, 4 cm
+= A
+> Compressões de alta qualidade: 100–120/min, 5–6 cm, retorno completo do tórax e mínima interrupção. Em ritmos chocáveis (FV/TV sem pulso), desfibrilação imediata; adrenalina 1 mg a cada 3–5 minutos; amiodarona 300 mg após o 3º choque.
+
+@ CM|142|2
+Paciente em choque com hipotensão, turgência jugular, abafamento de bulhas e pulso paradoxal. Qual o diagnóstico e o tratamento?
+A) Tamponamento cardíaco; pericardiocentese
+B) Choque hipovolêmico; volume
+C) Choque séptico; antibiótico
+D) Choque cardiogênico; dobutamina
+= A
+> A tríade de Beck (hipotensão, bulhas abafadas, turgência jugular) indica tamponamento — choque obstrutivo. Tratamento: pericardiocentese (ou janela pericárdica no trauma).
+
+@ CM|143|2
+Qual a conduta em situação de "não consigo intubar, não consigo oxigenar"?
+A) Insistir em novas tentativas de intubação
+B) Cricotireoidostomia cirúrgica
+C) Aguardar a respiração espontânea
+D) Apenas máscara facial
+= B
+> Via aérea cirúrgica de emergência (cricotireoidostomia) quando falham a intubação e a ventilação com máscara/dispositivo supraglótico. Em crianças menores de 10–12 anos, preferir punção cricotireóidea.
+
+@ CM|144|2
+Paciente com edema agudo de pulmão cardiogênico, consciente, cooperativo, SpO₂ de 88% sob O₂ suplementar. Qual a melhor opção ventilatória inicial?
+A) Intubação imediata em todos os casos
+B) Ventilação não invasiva (CPAP ou BiPAP)
+C) Oxigênio por cateter nasal e só
+D) Ventilação com bolsa-valva-máscara por horas
+= B
+> A VNI tem evidência robusta no EAP cardiogênico e na exacerbação de DPOC com acidose respiratória. Contraindicações: rebaixamento importante, vômitos, instabilidade, pneumotórax, trauma de face.
+
+@ CM|145|1
+Paciente apresenta urticária, edema de glote e hipotensão minutos após picada de abelha. Qual a droga de primeira linha?
+A) Adrenalina intramuscular na face lateral da coxa (0,3–0,5 mg)
+B) Prometazina IV
+C) Corticoide IV isolado
+D) Salbutamol inalatório isolado
+= A
+> Anafilaxia: adrenalina IM precoce (0,01 mg/kg, máx 0,5 mg), podendo repetir em 5–15 minutos, mais volume e posição de Trendelenburg. Anti-histamínicos e corticoides são adjuvantes.
+
+@ CM|149|2
+Paciente de 70 anos será submetido a cirurgia não cardíaca de alto risco e usa betabloqueador há anos por hipertensão. Qual a conduta no perioperatório?
+A) Manter o betabloqueador, sem suspender abruptamente
+B) Suspender 7 dias antes
+C) Iniciar dose alta de betabloqueador no dia da cirurgia
+D) Substituir por clonidina
+= A
+> Betabloqueador de uso crônico deve ser mantido (risco de rebote). Iniciar betabloqueador em dose alta no dia da cirurgia aumenta AVC e mortalidade (POISE). Suspender metformina e iSGLT2 (3–4 dias) e avaliar IECA/BRA.

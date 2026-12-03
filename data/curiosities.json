@@ -1,0 +1,327 @@
+[
+{
+"k": "História da medicina",
+"t": "Semmelweis e as mãos lavadas",
+"x": "Em 1847, Ignaz Semmelweis exigiu que estudantes lavassem as mãos com solução clorada antes de examinar parturientes na maternidade de Viena. A mortalidade por febre puerperal caiu de mais de 10% para cerca de 2%. Foi ridicularizado em vida: a teoria dos germes ainda não era aceita."
+},
+{
+"k": "História da medicina",
+"t": "John Snow e a bomba de Broad Street",
+"x": "Em 1854, John Snow mapeou os casos de cólera em Londres, ligou-os a uma bomba d'água contaminada e convenceu as autoridades a remover a alça da bomba. É considerado um marco fundador da epidemiologia: raciocínio por mapas, taxas e exposição."
+},
+{
+"k": "História da medicina",
+"t": "Fleming e o mofo curioso",
+"x": "Em 1928, Alexander Fleming notou que um fungo (Penicillium) contaminante inibia o crescimento de estafilococos numa placa esquecida. A penicilina só virou medicamento na década de 1940, com Florey e Chain."
+},
+{
+"k": "História da medicina",
+"t": "O estetoscópio nasceu do pudor",
+"x": "Em 1816, René Laennec, sem querer encostar o ouvido no tórax de uma jovem paciente, enrolou folhas de papel em um tubo e percebeu que ouvia os sons cardíacos melhor do que antes. Nascia o estetoscópio."
+},
+{
+"k": "História da medicina",
+"t": "Carlos Chagas, caso único",
+"x": "Em 1909, Carlos Chagas descreveu, em Lassance (MG), o parasita, o vetor (barbeiro), o hospedeiro e a doença que leva seu nome — uma façanha rara: um único pesquisador desvendando todo o ciclo de uma doença."
+},
+{
+"k": "História da medicina",
+"t": "A varíola foi erradicada",
+"x": "A OMS declarou a varíola erradicada em 1980, após campanha mundial de vacinação e vigilância. Foi a primeira (e, entre as humanas, ainda a única) doença infecciosa humana erradicada."
+},
+{
+"k": "História da medicina",
+"t": "Marshall bebeu H. pylori",
+"x": "Para provar que a bactéria causava gastrite, Barry Marshall bebeu uma cultura de H. pylori em 1984 e desenvolveu gastrite. Marshall e Warren ganharam o Nobel em 2005. Úlcera péptica passou de doença crônica a doença curável com antibióticos."
+},
+{
+"k": "História da medicina",
+"t": "Éter e a anestesia moderna",
+"x": "Em 1846, em Boston, William Morton demonstrou publicamente anestesia com éter durante uma cirurgia. Em poucos anos, a cirurgia deixou de ser uma corrida contra a dor."
+},
+{
+"k": "História da medicina",
+"t": "Banting, Best e a insulina",
+"x": "Em 1921-22, Banting e Best isolaram a insulina e salvaram crianças com diabetes tipo 1, até então condenadas em meses. O Nobel de 1923 foi para Banting e Macleod, que dividiram o prêmio com seus colaboradores."
+},
+{
+"k": "História da medicina",
+"t": "Einthoven e o ECG",
+"x": "Willem Einthoven criou o galvanômetro de corda e deu nome às ondas P, Q, R, S e T. Ganhou o Nobel de 1924. Os primeiros aparelhos pesavam centenas de quilos e usavam os pacientes com mãos e pés em baldes de água salgada."
+},
+{
+"k": "História da medicina",
+"t": "Lister e o fenol",
+"x": "Joseph Lister começou a usar ácido carbólico (fenol) em feridas e instrumentos nos anos 1860, reduzindo drasticamente a infecção cirúrgica. Foi o pai da antissepsia."
+},
+{
+"k": "História da medicina",
+"t": "Apgar não é só sigla",
+"x": "O Apgar leva o nome da anestesista Virginia Apgar, que o criou em 1952. Só depois surgiu o mnemônico: Aspecto, Pulso, Gesticulação, Atividade, Respiração."
+},
+{
+"k": "História da medicina",
+"t": "Reforma Sanitária e o SUS",
+"x": "A 8ª Conferência Nacional de Saúde (1986) lançou as bases do SUS, inscrito na Constituição de 1988 como \"direito de todos e dever do Estado\". A Lei 8.080 foi publicada em 1990. Cai muito em prova de saúde coletiva."
+},
+{
+"k": "História da medicina",
+"t": "PNI, de 1973",
+"x": "O Programa Nacional de Imunizações foi criado em 1973 e é um dos maiores programas públicos de vacinação do mundo. O Brasil eliminou a poliomielite (último caso em 1989) e interrompeu a circulação autóctone do sarampo em 2016 (que voltou a circular depois)."
+},
+{
+"k": "Pérola clínica",
+"t": "Tríade de Cushing",
+"x": "Hipertensão arterial (com pressão de pulso alargada), bradicardia e respiração irregular: hipertensão intracraniana grave com herniação iminente. Não confundir com a tríade de Beck (tamponamento) nem com a síndrome de Cushing."
+},
+{
+"k": "Pérola clínica",
+"t": "Tríade de Beck",
+"x": "Hipotensão, abafamento de bulhas e turgência jugular: tamponamento cardíaco. Pulso paradoxal (queda de PAS > 10 mmHg na inspiração) também é típico."
+},
+{
+"k": "Pérola clínica",
+"t": "Hipercalcemia: \"pedras, ossos, gemidos e sussurros\"",
+"x": "Cálculos renais, dor óssea, queixas abdominais (constipação, pancreatite, úlcera) e alterações psíquicas. As causas mais comuns: hiperparatireoidismo primário (paciente ambulatorial) e neoplasia (paciente internado)."
+},
+{
+"k": "Pérola clínica",
+"t": "Sinais de abdome agudo que caem em prova",
+"x": "Murphy: colecistite. McBurney: apendicite. Rovsing: dor em FID ao palpar a FIE. Psoas: apendicite retrocecal. Cullen e Grey-Turner: pancreatite grave/hemorragia retroperitoneal. Kehr: dor no ombro esquerdo por irritação diafragmática (ruptura esplênica). Courvoisier-Terrier: vesícula palpável indolor e icterícia."
+},
+{
+"k": "Pérola clínica",
+"t": "Choque neurogênico",
+"x": "Diferente do hemorrágico, cursa com hipotensão e bradicardia (perda do tônus simpático) com pele quente e seca. Resposta: volume e vasopressor; atenção a lesões medulares altas."
+},
+{
+"k": "Pérola clínica",
+"t": "Lúpus induzido por drogas",
+"x": "Hidralazina, procainamida, isoniazida e minociclina: anticorpo antiistona positivo, anti-dsDNA geralmente negativo, e melhora com a suspensão da droga. Raramente acomete rim e SNC."
+},
+{
+"k": "Pérola clínica",
+"t": "Tiamina antes da glicose",
+"x": "Em etilista desnutrido com rebaixamento, administrar tiamina antes de (ou junto com) a glicose, para não precipitar encefalopatia de Wernicke (confusão, ataxia e oftalmoplegia)."
+},
+{
+"k": "Pérola clínica",
+"t": "Dengue e anti-inflamatórios",
+"x": "Evite AAS e AINEs em suspeita de dengue: aumentam o risco de sangramento. Prefira paracetamol ou dipirona. A fase crítica ocorre na defervescência (3º ao 7º dia)."
+},
+{
+"k": "Pérola clínica",
+"t": "Hipercalemia e ECG",
+"x": "Se há alteração no ECG, a primeira medida é o gluconato de cálcio para estabilizar a membrana, antes de insulina com glicose, salbutamol e medidas para eliminar o potássio."
+},
+{
+"k": "Pérola clínica",
+"t": "Mulher em idade fértil com dor abdominal",
+"x": "Sempre peça beta-hCG antes de imagem com radiação ou de medicações: gravidez ectópica é diagnóstico que mata quando esquecido."
+},
+{
+"k": "Pérola clínica",
+"t": "Pré-eclâmpsia: prevenção",
+"x": "Em gestantes de alto risco, AAS em baixa dose (100 mg à noite, a partir de cerca de 12 semanas) e cálcio reduzem a incidência. O sulfato de magnésio previne e trata a eclâmpsia."
+},
+{
+"k": "Pérola clínica",
+"t": "Sangramento no 3º trimestre",
+"x": "Nunca faça toque vaginal antes de afastar placenta prévia por ultrassonografia. Sangue vivo e indolor = prévia; dor, hipertonia e sangue escuro = descolamento."
+},
+{
+"k": "Pérola clínica",
+"t": "Rh negativo",
+"x": "A imunoglobulina anti-D deve ser feita na 28ª semana e em até 72 h após o parto de RN Rh positivo, e após eventos sensibilizantes (aborto, ectópica, trauma, sangramento)."
+},
+{
+"k": "Pérola clínica",
+"t": "Sífilis: o parceiro",
+"x": "O tratamento do parceiro sexual faz parte do tratamento da gestante. Sem isso, o tratamento é considerado inadequado e o RN deve ser avaliado como de risco para sífilis congênita."
+},
+{
+"k": "Pérola clínica",
+"t": "Icterícia neonatal: o relógio",
+"x": "Antes de 24 h: patológica (hemólise, infecção). Após 2 semanas, com bilirrubina direta elevada e acolia: pense em atresia de vias biliares (Kasai idealmente antes de 60 dias)."
+},
+{
+"k": "Pérola clínica",
+"t": "Bronquiolite: o que não fazer",
+"x": "Na bronquiolite do lactente: nada de broncodilatador de rotina, corticoide, antibiótico ou radiografia sem indicação. O tratamento é suporte: oxigênio, hidratação e aspiração."
+},
+{
+"k": "Pérola clínica",
+"t": "Kawasaki: aneurismas",
+"x": "O risco de aneurismas coronarianos cai de ~25% para <5% com IGIV nos primeiros 10 dias da doença. Em prova: febre ≥ 5 dias + critérios clássicos → IGIV e AAS, sem esperar o ecocardiograma."
+},
+{
+"k": "Pérola clínica",
+"t": "Convulsão febril",
+"x": "Idade típica: 6 meses a 5 anos. A maioria é benigna e não exige anticonvulsivante contínuo nem neuroimagem. O risco de epilepsia futura é pouco maior que na população geral."
+},
+{
+"k": "Pérola clínica",
+"t": "Triagem neonatal: o coraçãozinho",
+"x": "Oximetria de pulso em MSD e membro inferior, entre 24 e 48 h de vida. Falha se SpO₂ < 95% em qualquer ponto ou diferença > 3% entre os dois. Detecta cardiopatias críticas ductodependentes."
+},
+{
+"k": "Pérola clínica",
+"t": "Dor torácica que mata",
+"x": "Cinco diagnósticos que não podem passar despercebidos: SCA, dissecção de aorta, TEP, pneumotórax hipertensivo e ruptura esofágica (Boerhaave). Pense neles antes de rotular como \"dor musculoesquelética\"."
+},
+{
+"k": "Mnemônico",
+"t": "MUDPILES: acidose com ânion gap alto",
+"x": "Metanol, Uremia, cetoacidose Diabética (e alcoólica), Paracetamol/Propilenoglicol, Isoniazida/Ferro, Lactato, Etilenoglicol, Salicilatos."
+},
+{
+"k": "Mnemônico",
+"t": "5 H e 5 T da parada cardíaca",
+"x": "Hs: Hipovolemia, Hipóxia, Hidrogênio (acidose), Hipo/hipercalemia, Hipotermia. Ts: pneumotórax hipertensivo (Tensão), Tamponamento, Toxinas, Trombose coronária, Trombose pulmonar."
+},
+{
+"k": "Mnemônico",
+"t": "Apgar",
+"x": "Aspecto (cor), Pulso (frequência cardíaca), Gesticulação (irritabilidade reflexa), Atividade (tônus), Respiração. Cada item vale 0, 1 ou 2; avaliado no 1º e 5º minutos."
+},
+{
+"k": "Mnemônico",
+"t": "Critérios de Jones",
+"x": "\"J♥NES\": Joints (artrite), ♥ (cardite), Nódulos subcutâneos, Eritema marginado, Sydenham (coreia). Menores: febre, artralgia, VHS/PCR altos e PR longo."
+},
+{
+"k": "Mnemônico",
+"t": "Tríade de Virchow",
+"x": "Estase venosa, lesão endotelial e hipercoagulabilidade. Todas as questões de TVP e TEP passam por algum desses três."
+},
+{
+"k": "Mnemônico",
+"t": "Causas de pancreatite aguda: \"I GET SMASHED\"",
+"x": "Idiopática, Gallstones (litíase), Etanol, Trauma, Steroids, Mumps (caxumba), Autoimune, Scorpion (escorpião), Hipertrigliceridemia/Hipercalcemia, ERCP, Drugs (drogas)."
+},
+{
+"k": "Mnemônico",
+"t": "TORSCH na gestação",
+"x": "Toxoplasmose, Outras (sífilis, parvovírus, varicela, Zika), Rubéola, Citomegalovírus, Herpes simples. Suspeite quando houver RCF, calcificações, microcefalia, hidropsia ou icterícia neonatal."
+},
+{
+"k": "Mnemônico",
+"t": "ABCDE do melanoma",
+"x": "Assimetria, Bordas irregulares, Cor variável, Diâmetro > 6 mm, Evolução. A mudança ao longo do tempo é o sinal mais valioso."
+},
+{
+"k": "Mnemônico",
+"t": "4 pilares da insuficiência cardíaca com FE reduzida",
+"x": "Betabloqueador, IECA/BRA/ARNI, antagonista mineralocorticoide (espironolactona) e iSGLT2. Todos reduzem mortalidade; diurético melhora sintomas."
+},
+{
+"k": "Mnemônico",
+"t": "SNOUT e SPIN",
+"x": "SeNsibilidade alta, teste Negativo, exclui (SNOUT). ESPecificidade alta, teste Positivo, confirma (SPIN). Rastreamento pede alta sensibilidade; confirmação pede alta especificidade."
+},
+{
+"k": "Mnemônico",
+"t": "Rastreamento: critérios de Wilson",
+"x": "Doença importante, história natural conhecida, fase pré-clínica identificável, teste aceitável e seguro, tratamento disponível e melhor na fase inicial, e custo-benefício razoável."
+},
+{
+"k": "Mnemônico",
+"t": "Níveis de prevenção",
+"x": "Primária evita a doença (vacina, saneamento); secundária detecta cedo (rastreamento); terciária reduz sequelas (reabilitação); quaternária evita danos da medicina (exames e remédios em excesso)."
+},
+{
+"k": "Curiosidade",
+"t": "O coração que não para",
+"x": "O coração bate cerca de 100 mil vezes por dia e bombeia mais de 7 mil litros de sangue em 24 horas, algo próximo de 2,5 bilhões de batimentos em uma vida longa."
+},
+{
+"k": "Curiosidade",
+"t": "Pâncreas: \"todo carne\"",
+"x": "A palavra vem do grego pan (todo) + kreas (carne), por ser um órgão sem cartilagem ou osso, só tecido glandular. Produz enzimas digestivas (exócrino) e hormônios como insulina e glucagon (endócrino)."
+},
+{
+"k": "Curiosidade",
+"t": "Brasil e hanseníase",
+"x": "O Brasil é o segundo país do mundo em número de casos de hanseníase, atrás apenas da Índia. O diagnóstico é clínico: lesão com perda de sensibilidade, nervo espessado ou baciloscopia positiva."
+},
+{
+"k": "Curiosidade",
+"t": "SAMU 192",
+"x": "O Serviço de Atendimento Móvel de Urgência foi criado em 2003 dentro da Política Nacional de Atenção às Urgências. Em prova, lembre das cores de classificação de risco (Manchester): vermelho, laranja, amarelo, verde e azul."
+},
+{
+"k": "Curiosidade",
+"t": "O olho e o reflexo vermelho",
+"x": "O \"teste do olhinho\" avalia o reflexo vermelho para detectar leucocoria (catarata congênita, retinoblastoma, retinopatia da prematuridade). Deve ser feito na maternidade e repetido em consultas de puericultura."
+},
+{
+"k": "Curiosidade",
+"t": "Leptospirose e enchentes",
+"x": "Após enchentes, o número de casos de leptospirose sobe de uma a duas semanas depois. A urina de ratos contamina a água; a penetração ocorre por pele íntegra ou com pequenas lesões."
+},
+{
+"k": "Curiosidade",
+"t": "Dedo em baqueta",
+"x": "O baqueteamento digital se associa a câncer de pulmão, fibrose cística, bronquiectasias, cardiopatias cianóticas, endocardite e doença inflamatória intestinal. Pode ser familiar e benigno."
+},
+{
+"k": "Curiosidade",
+"t": "Febre amarela e os macacos",
+"x": "O Brasil mantém o ciclo silvestre da febre amarela; epizootias (mortes de macacos) são sinal de alerta de vigilância. A vacina é de vírus vivo atenuado, com dose única."
+},
+{
+"k": "Dica de prova",
+"t": "Saúde coletiva rende pontos",
+"x": "Em muitas provas, Medicina Preventiva e Saúde Coletiva têm peso quase igual ao de uma grande área clínica e exigem pouca \"decoreba\" difícil. Priorize Lei 8.080/8.142, princípios do SUS, indicadores e estudos epidemiológicos."
+},
+{
+"k": "Dica de prova",
+"t": "Leia o enunciado do fim para o começo",
+"x": "Antes de ler o caso, veja a pergunta e as alternativas. Assim você já sabe o que procurar (diagnóstico, conduta, exame, mecanismo) e economiza tempo."
+},
+{
+"k": "Dica de prova",
+"t": "Ritmo de prova",
+"x": "Divida o tempo total pelo número de questões. Passe pelas que você sabe e deixe as duvidosas para a segunda volta. Marcar no caderno de prova e transcrever no fim aumenta o risco de erro: sempre confira o gabarito."
+},
+{
+"k": "Dica de prova",
+"t": "Conduta: a mais \"padrão\"",
+"x": "Se a questão pede \"a melhor conduta\", escolha a conduta de primeira linha recomendada pela diretriz, e não a mais sofisticada. Estabilize o paciente antes de investigar (ABC)."
+},
+{
+"k": "Dica de prova",
+"t": "Pegadinhas de interpretação",
+"x": "Palavras como \"EXCETO\", \"mais provável\", \"primeira medida\", \"inicial\" mudam a resposta. Sublinhe-as. Muitas questões têm duas alternativas verdadeiras; a correta responde exatamente ao que foi perguntado."
+},
+{
+"k": "Estudar melhor",
+"t": "Efeito do teste",
+"x": "Tentar lembrar ativamente (questões, flashcards, resumo de memória) fixa mais do que reler o texto. É a base do método do site: leia, depois teste-se. Roediger e Karpicke mostraram esse efeito em 2006."
+},
+{
+"k": "Estudar melhor",
+"t": "Curva do esquecimento",
+"x": "Ebbinghaus mostrou em 1885 que esquecemos rápido logo após o estudo e mais devagar depois. Cada revisão feita no momento certo estica o tempo de retenção: é isso que o algoritmo de revisão espaçada do site calcula."
+},
+{
+"k": "Estudar melhor",
+"t": "Intercalar as matérias",
+"x": "Alternar áreas em um mesmo dia (clínica, pediatria, GO) parece mais difícil, mas melhora a retenção e a capacidade de distinguir doenças parecidas. O planejador já faz isso por você."
+},
+{
+"k": "Estudar melhor",
+"t": "Erro é dado, não derrota",
+"x": "Cada questão errada diz o que revisar. Registre o motivo (não sabia, confundi, falta de atenção) no caderno de erros: o padrão dos seus erros é o seu melhor guia de estudo."
+},
+{
+"k": "Estudar melhor",
+"t": "Sono consolida memória",
+"x": "Dormir bem depois de estudar melhora a consolidação. Trocar a noite inteira por mais horas de estudo costuma render menos do que uma noite completa e uma revisão matinal curta."
+},
+{
+"k": "Estudar melhor",
+"t": "Consistência vence intensidade",
+"x": "Estudos sobre formação de hábito mostram que a regularidade pesa mais do que a duração de cada sessão. Por isso o site aceita um \"dia mínimo viável\": 25 minutos mantêm a sequência e o ritmo."
+}
+]

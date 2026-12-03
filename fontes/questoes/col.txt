@@ -1,0 +1,314 @@
+@ COL|318|1
+O coeficiente de mortalidade infantil é calculado dividindo-se o número de óbitos de menores de um ano pelo número de:
+A) Nascidos vivos no mesmo período e local, multiplicado por 1.000
+B) Habitantes totais, multiplicado por 1.000
+C) Nascimentos totais (vivos e mortos), multiplicado por 100
+D) Mulheres em idade fértil, multiplicado por 1.000
+= A
+> A taxa de mortalidade infantil usa nascidos vivos no denominador (por 1.000). A razão de mortalidade materna é expressa por 100.000 nascidos vivos. Os componentes: neonatal precoce (0–6 dias), neonatal tardio (7–27) e pós-neonatal (28 dias a 1 ano).
+
+@ COL|319|2
+Em uma população de 10.000 pessoas, 200 apresentam determinada doença crônica em janeiro e, ao longo do ano, surgem 100 novos casos. Qual a prevalência pontual em janeiro?
+A) 2%
+B) 1%
+C) 3%
+D) 0,2%
+= A
+> Prevalência = casos existentes/população = 200/10.000 = 2%. Incidência acumulada do ano = casos novos/população em risco (100/9.800 ≈ 1%). A prevalência depende da incidência e da duração da doença.
+
+@ COL|320|2
+Em um estudo, o risco de infarto foi de 20% nos expostos e de 10% nos não expostos. Qual o risco relativo e a redução absoluta de risco se a exposição for evitada?
+A) RR = 2; diferença de risco de 10 pontos percentuais
+B) RR = 0,5; diferença de 5 pontos
+C) RR = 10; diferença de 2 pontos
+D) RR = 1; diferença de 0
+= A
+> RR = 0,20/0,10 = 2. Diferença de risco (risco atribuível) = 0,20 − 0,10 = 10 pp; número necessário para tratar/prejudicar = 1/0,10 = 10.
+
+@ COL|321|2
+Qual estudo é mais indicado para investigar fatores de risco de uma doença rara?
+A) Caso-controle
+B) Ensaio clínico randomizado
+C) Estudo ecológico
+D) Coorte prospectiva
+= A
+> Em doenças raras, o estudo de caso-controle é eficiente e a medida de associação é a odds ratio. A coorte é melhor para exposições raras e para calcular incidência e risco relativo.
+
+@ COL|321|2
+Qual o desenho com maior nível de evidência para avaliar a eficácia de uma intervenção terapêutica?
+A) Série de casos
+B) Ensaio clínico randomizado (e suas revisões sistemáticas)
+C) Relato de caso
+D) Estudo transversal
+= B
+> A randomização distribui os fatores de confusão, conhecidos e desconhecidos, de forma equilibrada. O topo da pirâmide de evidências é a revisão sistemática/metanálise de ensaios clínicos randomizados.
+
+@ COL|322|2
+Em um estudo, o grupo com maior tabagismo também tinha maior consumo de álcool, que também causa o desfecho. Qual o termo para o viés relacionado?
+A) Viés de confusão
+B) Viés de seleção
+C) Viés de aferição
+D) Viés de lembrança
+= A
+> Fator de confusão associa-se à exposição e ao desfecho sem pertencer à cadeia causal; controla-se por randomização, restrição, pareamento, estratificação ou análise multivariada.
+
+@ COL|323|2
+Um teste tem sensibilidade de 90% e especificidade de 80%. Qual afirmação é verdadeira?
+A) Em teste negativo, a probabilidade de doença é baixa, pois a sensibilidade é alta (bom para excluir)
+B) O valor preditivo positivo independe da prevalência
+C) A especificidade mede a proporção de doentes com teste positivo
+D) Sensibilidade e especificidade variam com a prevalência
+= A
+> Testes sensíveis ("SNOUT") excluem a doença quando negativos; específicos ("SPIN") confirmam quando positivos. VPP e VPN dependem da prevalência; sensibilidade e especificidade são propriedades do teste.
+
+@ COL|324|2
+Segundo os níveis de prevenção, o rastreamento de câncer de colo uterino com Papanicolau (e testes de HPV) corresponde à prevenção:
+A) Primária
+B) Secundária
+C) Terciária
+D) Quaternária
+= B
+> Prevenção secundária: diagnóstico precoce na fase pré-clínica. Primária: evita o surgimento da doença (vacinação, saneamento). Terciária: reduz incapacidades (reabilitação). Quaternária: evita iatrogenia e excesso de medicalização.
+
+@ COL|325|1
+Em uma distribuição normal, qual a proporção aproximada de valores situados dentro de dois desvios-padrão da média?
+A) 68%
+B) 95%
+C) 99,7%
+D) 50%
+= B
+> Regra empírica: ±1 DP ≈ 68%; ±2 DP ≈ 95%; ±3 DP ≈ 99,7%. A mediana é preferida na distribuição assimétrica.
+
+@ COL|326|2
+Um valor de p = 0,03 em um ensaio clínico significa:
+A) Probabilidade de 3% de o resultado observado (ou mais extremo) ocorrer por acaso se a hipótese nula for verdadeira
+B) A probabilidade de a hipótese nula ser verdadeira é de 3%
+C) O efeito do tratamento é de 3%
+D) O estudo tem 97% de poder
+= A
+> O valor p é a probabilidade de observar dados tão extremos quanto os obtidos, assumindo H0. Não é a probabilidade de a hipótese ser verdadeira. O intervalo de confiança de 95% do RR que inclui 1 equivale a p > 0,05.
+
+@ COL|327|2
+Qual das condições abaixo é de notificação compulsória imediata (em até 24 horas) ao município?
+A) Sarampo
+B) Hipertensão arterial
+C) Diabetes mellitus
+D) Asma
+= A
+> Doenças de notificação imediata (24 h) incluem sarampo, poliomielite/paralisia flácida aguda, cólera, raiva humana, febre amarela e difteria, entre outras da lista nacional vigente. Doenças crônicas não transmissíveis como HAS, DM e asma não são de notificação compulsória.
+
+@ COL|331|1
+Qual a lei que dispõe sobre a participação da comunidade na gestão do SUS e as transferências intergovernamentais de recursos financeiros?
+A) Lei 8.142/1990
+B) Lei 8.080/1990
+C) Lei 9.656/1998
+D) Lei 12.401/2011
+= A
+> A Lei 8.080 (Lei Orgânica da Saúde) dispõe sobre organização e funcionamento do SUS; a Lei 8.142, sobre conselhos e conferências de saúde e transferências financeiras (fundo a fundo). A Lei 9.656 regulamenta os planos de saúde.
+
+@ COL|331|2
+Qual dos princípios abaixo é doutrinário do SUS?
+A) Universalidade, integralidade e equidade
+B) Regionalização, hierarquização e descentralização
+C) Capacidade de resolução e participação privada
+D) Seguro-saúde obrigatório
+= A
+> Princípios doutrinários: universalidade, integralidade e equidade. Princípios organizativos: regionalização e hierarquização, descentralização com comando único em cada esfera, participação da comunidade e resolubilidade.
+
+@ COL|332|2
+Segundo a Lei Complementar 141/2012, qual o percentual mínimo da arrecadação de impostos que os municípios devem aplicar em ações e serviços públicos de saúde?
+A) 15%
+B) 12%
+C) 25%
+D) Não há vinculação mínima para os municípios
+= A
+> LC 141/2012: municípios aplicam no mínimo 15% e estados 12% da arrecadação de impostos; a regra da União variou ao longo do tempo (EC 86/2015, teto de gastos, arcabouço fiscal) — confirme o critério da banca.
+
+@ COL|334|2
+Qual o papel da Atenção Primária nas Redes de Atenção à Saúde, segundo o Ministério da Saúde?
+A) Coordenar o cuidado e ser a porta de entrada preferencial do sistema
+B) Apenas realizar vacinação
+C) Atender apenas urgências
+D) Substituir os hospitais
+= A
+> A APS é o centro de comunicação das RAS, com funções de resolução, coordenação do cuidado e responsabilização. Os atributos essenciais são acesso de primeiro contato, longitudinalidade, integralidade e coordenação.
+
+@ COL|336|2
+Qual a composição mínima da equipe de Saúde da Família (eSF) prevista pela PNAB?
+A) Médico, enfermeiro, técnico/auxiliar de enfermagem e agente comunitário de saúde
+B) Médico, dentista e psicólogo
+C) Apenas médico e enfermeiro
+D) Médico, fisioterapeuta e assistente social
+= A
+> A eSF tem médico (generalista ou especialista em saúde da família/MFC), enfermeiro, técnico ou auxiliar de enfermagem e ACS. Equipes ampliadas (eMulti) dão apoio matricial às eSF.
+
+@ COL|338|2
+Acidente de trabalho típico, doença profissional e doença do trabalho exigem, entre outras obrigações da empresa, a emissão de qual documento?
+A) CAT — Comunicação de Acidente de Trabalho
+B) ASO
+C) PCMSO
+D) PPRA
+= A
+> A CAT deve ser emitida até o 1º dia útil seguinte ao acidente (imediatamente em caso de morte). O ASO é o atestado de saúde ocupacional emitido nos exames admissionais, periódicos e demissionais.
+
+@ COL|341|2
+O médico pode revelar o sigilo profissional nas seguintes situações:
+A) Dever legal (ex.: notificação compulsória), justa causa ou autorização expressa do paciente
+B) Quando a família solicitar
+C) Quando o paciente for menor de idade, sempre
+D) A pedido do empregador
+= A
+> O Código de Ética Médica veda a revelação de segredo, salvo por motivo justo, dever legal ou consentimento escrito do paciente. O dever de sigilo persiste após a morte do paciente.
+
+@ COL|342|2
+Em pesquisa com seres humanos, a análise ética no Brasil é feita por:
+A) Comitê de Ética em Pesquisa (CEP), com apoio da CONEP
+B) Apenas o pesquisador
+C) Conselho Regional de Medicina isoladamente
+D) Ministério Público
+= A
+> O sistema CEP/CONEP avalia protocolos. O Termo de Consentimento Livre e Esclarecido é obrigatório; princípios bioéticos: autonomia, beneficência, não maleficência e justiça.
+
+@ COL|343|2
+Segundo as normas do CFM, a declaração de óbito de pessoa com morte natural, sem assistência médica prévia e sem serviço de verificação de óbitos, deve ser:
+A) Emitida por médico (do SVO ou, onde não houver, qualquer médico da localidade)
+B) Emitida por enfermeiro
+C) Emitida por cartório sem médico
+D) Não obrigatória
+= A
+> Em morte natural com doença diagnosticada, o médico assistente emite. Morte por causas externas ou suspeitas é de competência do médico-legista (IML); morte natural sem assistência é do SVO.
+
+@ MFC|347|2
+Qual atributo da Atenção Primária corresponde ao vínculo e acompanhamento do paciente ao longo do tempo, independentemente de existir doença?
+A) Longitudinalidade
+B) Coordenação
+C) Integralidade
+D) Primeiro contato
+= A
+> Os atributos de Starfield: essenciais (primeiro contato, longitudinalidade, integralidade, coordenação) e derivados (orientação familiar, comunitária e competência cultural).
+
+@ MFC|348|2
+O método clínico centrado na pessoa inclui, entre seus componentes:
+A) Explorar a doença e a experiência da doença (sentimentos, ideias, funções e expectativas)
+B) Substituir o modelo biomédico
+C) Focar apenas no diagnóstico
+D) Impedir a participação do paciente
+= A
+> O MCCP tem quatro componentes: explorar a doença e a experiência da pessoa (SIFE: sentimentos, ideias, funcionalidade, expectativas), entender a pessoa como um todo, elaborar plano conjunto, fortalecer a relação médico-pessoa.
+
+@ MFC|349|2
+Qual instrumento representa graficamente as relações da família com a rede social de apoio externa (instituições e pessoas)?
+A) Ecomapa
+B) Genograma
+C) APGAR familiar
+D) FIRO
+= A
+> O genograma representa a estrutura e relações da família, ao longo de gerações. O ecomapa mostra as ligações com a comunidade e instituições. O APGAR familiar avalia o funcionamento familiar.
+
+@ MFC|350|2
+O conceito de prevenção quaternária se relaciona a:
+A) Evitar iatrogenia e o excesso de intervenção e medicalização
+B) Reabilitar após a doença
+C) Vacinação
+D) Rastreamento populacional de todos os cânceres
+= A
+> Prevenção quaternária (Marc Jamoulle): ações para identificar pessoas em risco de sobremedicalização e protegê-las de novas intervenções inapropriadas.
+
+@ MFC|351|2
+Qual rastreamento é recomendado na APS para mulheres de risco habitual entre 50 e 69 anos, segundo o Ministério da Saúde?
+A) Mamografia bienal
+B) Mamografia semestral desde os 30 anos
+C) Ressonância anual para todas
+D) Ultrassom mamário anual
+= A
+> O Ministério da Saúde recomenda mamografia bienal em mulheres de 50 a 69 anos (outras sociedades, como FEBRASGO/SBM/CBR, recomendam anualmente a partir de 40 anos). Confirme o critério do edital/banca.
+
+@ MFC|352|2
+Em paciente hipertenso e diabético na APS, qual a abordagem preferencial?
+A) Plano de cuidado individualizado, com metas pactuadas, estratificação de risco, autocuidado apoiado e seguimento longitudinal
+B) Encaminhar todos ao especialista
+C) Apenas dispensar medicações
+D) Consultas somente quando houver sintomas
+= A
+> Condições crônicas na APS exigem coordenação do cuidado, estratificação de risco, autocuidado apoiado e uso racional de exames e medicamentos; modelo de atenção às condições crônicas (Wagner).
+
+@ SM|360|1
+Paciente de 35 anos com humor deprimido, anedonia, insônia, perda de peso e ideação suicida passiva há 4 semanas. Qual o tratamento inicial mais adequado?
+A) Inibidor seletivo da recaptação de serotonina e psicoterapia, com avaliação do risco suicida
+B) Benzodiazepínico isolado
+C) Lítio
+D) Antipsicótico típico
+= A
+> Episódio depressivo moderado a grave: ISRS (sertralina, escitalopram) com psicoterapia. A resposta aparece em 2–4 semanas. Antidepressivo isolado em quadros com mania prévia pode induzir virada.
+
+@ SM|361|2
+Qual o tratamento de manutenção de primeira linha do transtorno bipolar?
+A) Lítio ou valproato (estabilizadores do humor)
+B) Antidepressivo isolado
+C) Benzodiazepínico isolado
+D) Psicoterapia isolada sem fármacos
+= A
+> O lítio reduz a mortalidade por suicídio. Monitorar litemia, função renal e tireoidiana; evitar AINE, tiazídicos e IECA (elevam a litemia). Valproato é teratogênico.
+
+@ SM|362|2
+Paciente de 22 anos com delírios persecutórios, alucinações auditivas e retraimento há 8 meses. Qual o diagnóstico mais provável e a droga de escolha?
+A) Esquizofrenia; antipsicótico (ex.: risperidona, olanzapina)
+B) Transtorno bipolar; lítio
+C) Depressão maior; sertralina
+D) TOC; clomipramina
+= A
+> Sintomas psicóticos por mais de 6 meses, com prejuízo funcional, definem esquizofrenia. Em casos refratários (falha de 2 antipsicóticos), clozapina, com monitorização do hemograma.
+
+@ SM|363|2
+Paciente com preocupações excessivas e persistentes por mais de 6 meses, tensão muscular, insônia e irritabilidade. Qual o tratamento de primeira linha?
+A) ISRS/IRSN com TCC
+B) Benzodiazepínico contínuo por anos
+C) Antipsicótico
+D) Lítio
+= A
+> Transtorno de ansiedade generalizada: ISRS/IRSN e TCC; benzodiazepínicos apenas de curta duração por risco de dependência.
+
+@ SM|364|2
+Paciente etilista com síndrome de abstinência alcoólica grave (tremores, alucinações, agitação e convulsão). Qual a medicação de escolha e o cuidado associado?
+A) Benzodiazepínico (diazepam/lorazepam) e tiamina antes da glicose
+B) Haloperidol isolado
+C) Apenas hidratação
+D) Naltrexona
+= A
+> Benzodiazepínicos tratam a abstinência e previnem convulsão e delirium tremens. Tiamina é administrada antes da glicose para evitar encefalopatia de Wernicke. Naltrexona e acamprosato são para a manutenção da abstinência.
+
+@ SM|365|2
+Qual é o fator mais associado ao suicídio consumado?
+A) Tentativa prévia de suicídio
+B) Sexo feminino
+C) Ausência de transtorno mental
+D) Idade menor de 10 anos
+= A
+> Tentativa prévia é o principal preditor; transtornos mentais (depressão, bipolar, abuso de substâncias), acesso a meios letais e desesperança também contribuem. Perguntar sobre suicídio não aumenta o risco.
+
+@ SM|369|2
+Paciente em uso de carbonato de lítio apresenta tremores grosseiros, vômitos, diarreia e ataxia após iniciar ibuprofeno. Qual a suspeita?
+A) Intoxicação por lítio
+B) Síndrome serotoninérgica
+C) Discinesia tardia
+D) Síndrome neuroléptica maligna
+= A
+> AINE, tiazídicos e IECA reduzem o clearance do lítio; a faixa terapêutica é estreita (0,6–1,2 mEq/L). Tratar com hidratação e hemodiálise nos casos graves.
+
+@ SM|371|2
+Paciente com agitação psicomotora intensa por provável psicose, sem causa orgânica evidente. Qual a abordagem inicial?
+A) Abordagem verbal/desescalada e, se necessário, sedação com antipsicótico e/ou benzodiazepínico, após excluir causas orgânicas
+B) Contenção física prolongada sem sedação
+C) Alta imediata
+D) Corticoide
+= A
+> A contenção física é o último recurso, breve e acompanhada de monitorização. Sempre investigar causas orgânicas (hipoglicemia, intoxicação, delirium) antes de rotular como psiquiátrico.
+
+@ SM|372|2
+A Lei 10.216/2001 (Reforma Psiquiátrica) estabelece:
+A) Os direitos das pessoas com transtornos mentais e o redirecionamento do modelo assistencial para serviços comunitários
+B) A criação de manicômios
+C) A internação compulsória como regra
+D) A extinção da assistência em saúde mental
+= A
+> A internação psiquiátrica só é indicada quando os recursos extra-hospitalares são insuficientes; tipos: voluntária, involuntária e compulsória (determinada pela justiça). A RAPS inclui CAPS, residências terapêuticas e leitos em hospital geral.
