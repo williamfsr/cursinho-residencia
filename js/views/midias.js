@@ -7,9 +7,23 @@ import { mountNote } from '../richnote.js';
 import { logAct } from '../store.js';
 import * as M from '../media.js';
 import { createTorrentFrame, isVideo, baseName, fmtSize, parseMagnet } from '../torrent.js';
+import * as SS from '../streamsrv.js';
 
 const tfmt = s => { s = Math.max(0, Math.floor(s || 0)); const hh = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60; return hh ? `${hh}:${String(m).padStart(2, '0')}:${String(ss).padStart(2, '0')}` : `${m}:${String(ss).padStart(2, '0')}`; };
 const topicName = t => D.topicById[t]?.t || ('Tópico ' + t);
+// Aviso quando o torrent fica sem nenhum par: devolve o texto (ou '') a cada atualização de progresso.
+function peerWatch(item, viaServer = false) {
+  let since = 0;
+  return p => {
+    if (p.peers || p.done) { since = 0; return ''; }
+    since ||= Date.now();
+    const s = Math.round((Date.now() - since) / 1000);
+    if (s < 25) return '';
+    if (viaServer) return `Nenhum par encontrado há ${s} s. O servidor de streaming está funcionando, mas este torrent não tem ninguém compartilhando agora (sem seeds) ou a rede bloqueia o BitTorrent. Tente de novo mais tarde, outro torrent ou outro magnet do mesmo conteúdo.`;
+    let semWs = false; try { const m = parseMagnet(item.magnet || ''); semWs = !m.trackers.some(t => /^wss?:/i.test(t)) && !m.ws.length; } catch { }
+    return `Nenhum par encontrado há ${s} s. O navegador só conecta a pares WebRTC, e a maioria dos torrents comuns não tem nenhum — por isso fica em 0 bytes.${semWs ? ' Este magnet só traz trackers comuns (udp/http); o app já tentou também os trackers web públicos.' : ''} Saídas: (1) baixe num cliente de torrent e use “Vídeo do dispositivo”; ou (2) use “Link direto de vídeo” com o endereço HTTP do arquivo.`;
+  };
+}
 const kindIcon = k => ({ magnet: '🧲', torrent: '📄', local: '🎞', url: '🔗' }[k] || '🎬');
 const fileIcon = p => isVideo(p) ? '🎬' : M.isAudio(p) ? '🎧' : M.isPdf(p) ? '📕' : /\.(pptx?|docx?|epub|txt|md)$/i.test(p) ? '📎' : '📁';
 const playable = p => isVideo(p) || M.isAudio(p);
@@ -93,12 +107,20 @@ async function listView(root) {
   }
   const how = h('details', { class: 'card' }, h('summary', null, 'ℹ️ Como funciona e quais são os limites'), h('div', { class: 'stack small' },
     h('p', null, 'O link/arquivo fica guardado aqui, só no seu navegador, até você excluir. Ao abrir, o app lê a lista de arquivos do torrent, deixa você baixar ou assistir em streaming e liga cada aula à trilha da doença correspondente (você pode corrigir com o ×).'),
-    h('p', null, '⚠️ O navegador só fala com pares que usam WebRTC (webseeds ou outros navegadores). Torrents comuns (só TCP/UDP) podem não achar nenhum par — nesse caso, baixe o vídeo num cliente de torrent e use “Vídeo do dispositivo”; o rastreio e as notas funcionam igual.'),
+    h('p', null, '🧲 Servidor de streaming (recomendado para torrents comuns): rode o programa “Modular Med Stream” no computador e cole o endereço em Ajustes. Ele faz o papel do “streaming server” do Stremio: fala com o BitTorrent de verdade, e o vídeo chega ao app por http://127.0.0.1.'),
+    h('p', null, '⚠️ Sem o servidor, o navegador só fala com pares que usam WebRTC (webseeds ou outros navegadores). Torrents comuns (só TCP/UDP) podem não achar nenhum par — nesse caso, baixe o vídeo num cliente de torrent e use “Vídeo do dispositivo”; o rastreio e as notas funcionam igual.'),
     h('p', null, 'Arquivos .mkv/.avi muitas vezes não tocam no navegador. O arquivo baixado fica na memória enquanto é montado: vídeos muito grandes (acima de ~1 GB) podem travar o aparelho.'),
     h('p', null, 'Ao usar torrent seu endereço de IP fica visível para os outros pares. Use só com conteúdo que você tem direito de acessar.')));
+  const ssLine = h('p', { class: 'muted small', role: 'status' }, '');
+  SS.ping().then(r => {
+    ssLine.textContent = '';
+    if (r.ok) ssLine.append(h('span', null, `🧲 Streaming: servidor local conectado (motor ${r.engine}). Torrents comuns funcionam.`));
+    else if (r.reason === 'sem-config') ssLine.append(h('span', null, '🧲 Streaming: usando o torrent do navegador (só pares WebRTC; a maioria dos torrents comuns não funciona assim). Para torrents comuns, configure o servidor local em '), h('a', { href: '#/config' }, 'Ajustes → Servidor de streaming'), h('span', null, '.'));
+    else ssLine.append(h('span', null, '⚠️ Servidor de streaming configurado, mas não responde. Abra o programa Modular Med Stream no computador ou revise em '), h('a', { href: '#/config' }, 'Ajustes'), h('span', null, '.'));
+  });
   root.append(header('Mídias', 'Torrents, magnets e vídeos de aula: baixe ou assista em streaming, com rastreio automático por doença e notas durante o vídeo.',
     h('button', { class: 'btn ghost small', title: 'Refaz o vínculo automático (não mexe nos que você fez à mão)', onClick: async () => { await M.retrackAll(); toast('Rastreio refeito', '', 'ok'); draw(); } }, '🔄 Refazer rastreio')),
-    h('div', { class: 'card stack' }, h('h3', null, '＋ Adicionar'), tbox, h('div', { class: 'row' }, h('button', { class: 'btn primary', onClick: addMagnet }, '🧲 Guardar link magnet'), h('span', { class: 'sp' })), drop), how, listEl);
+    h('div', { class: 'card stack' }, h('h3', null, '＋ Adicionar'), tbox, h('div', { class: 'row' }, h('button', { class: 'btn primary', onClick: addMagnet }, '🧲 Guardar link magnet'), h('span', { class: 'sp' })), drop), ssLine, how, listEl);
 
   async function draw() {
     clear(listEl);
@@ -136,26 +158,31 @@ async function itemView(root, item) {
 
   function dlStat(text, err = false, p = null) {
     dlBox.hidden = false; clear(dlBox);
-    dlBox.append(h('div', { class: 'row wrap' }, h('div', { class: 'sp' }, h('b', { class: err ? 'bad' : '' }, err ? '⚠️ ' : '⬇ '), text), h('button', { class: 'btn ghost small', onClick: closeSession }, 'Encerrar conexão')), p != null ? bar(p) : null);
+    dlBox.append(h('div', { class: 'row wrap' }, h('div', { class: 'sp' }, h('b', { class: err ? 'bad' : '' }, err ? '⚠️ ' : '⬇ '), text), h('button', { class: 'btn ghost small', onClick: closeSession }, 'Encerrar conexão')), ...(p != null ? [bar(p)] : []));
   }
   function closeSession() { if (sess) { sess.fr.destroy(); sess = null; } dlBox.hidden = true; }
+  let sessInit = null, viaServer = false;
   async function session() {
     if (sess) return sess;
-    const fr = createTorrentFrame(); fr.el.classList.add('mini'); document.body.append(fr.el);
-    const st = { fr };
-    st.metaP = new Promise(res => fr.on('meta', async m => {
-      if (!item.metaOk) { const it = await M.applyMeta(item.id, { name: m.name, files: m.files, tf: m.tf }); if (it) Object.assign(item, it); drawAll(); }
-      else if (!(await M.torrentBytes(item.id)) && m.tf && m.tf.length) { /* guarda o .torrent para abrir mais rápido na próxima vez */ await M.applyMeta(item.id, { name: item.name, files: item.files, tf: m.tf }); }
-      dlStat(`Conectado: ${m.files.length} arquivo(s) no torrent.`); res(m);
-    }));
-    fr.on('prog', p => { if (!dead) dlStat(`${fmtSize(p.done)} baixados · ${p.peers} par(es) · ${speedTxt(p.down)}`, false, p.fprog != null ? p.fprog : p.progress); });
-    fr.on('err', m => dlStat(m.msg, true));
-    dlStat('Procurando pares… (só conecta a pares WebRTC)');
-    const src = (await M.torrentBytes(item.id)) || M.itemMagnet(item);
-    fr.send({ t: 'add', src });
-    sess = st;
-    setTimeout(() => { if (sess === st && !item.metaOk) dlStat('Nenhum par respondeu ainda. Isso é comum: o navegador só acha pares WebRTC. Se continuar assim, baixe o torrent num cliente comum e use “Vídeo do dispositivo”.', true); }, 40000);
-    return st;
+    return (sessInit ||= (async () => {
+      const cfg = await SS.available();
+      viaServer = !!cfg;
+      const fr = cfg ? SS.createServerFrame(cfg) : createTorrentFrame(); fr.el.classList.add('mini'); document.body.append(fr.el);
+      const st = { fr };
+      st.metaP = new Promise(res => fr.on('meta', async m => {
+        if (!item.metaOk) { const it = await M.applyMeta(item.id, { name: m.name, files: m.files, tf: m.tf }); if (it) Object.assign(item, it); drawAll(); }
+        else if (!(await M.torrentBytes(item.id)) && m.tf && m.tf.length) { /* guarda o .torrent para abrir mais rápido na próxima vez */ await M.applyMeta(item.id, { name: item.name, files: item.files, tf: m.tf }); }
+        dlStat(`Conectado: ${m.files.length} arquivo(s) no torrent.`); res(m);
+      }));
+      const pw = peerWatch(item, viaServer);
+      fr.on('prog', p => { if (dead) return; const w = pw(p); if (w) dlStat(w, true); else dlStat(`${fmtSize(p.done)} baixados · ${p.peers} par(es) · ${speedTxt(p.down)}`, false, p.fprog != null ? p.fprog : p.progress); });
+      fr.on('err', m => dlStat(m.msg, true));
+      dlStat(cfg ? 'Procurando pares pelo servidor de streaming…' : 'Procurando pares… (só conecta a pares WebRTC)');
+      const src = (await M.torrentBytes(item.id)) || M.itemMagnet(item);
+      fr.send({ t: 'add', src });
+      sess = st;
+      return st;
+    })().finally(() => { sessInit = null; }));
   }
   const queue = fn => (chain = chain.then(fn, fn));
   async function fetchBlob(f) {
@@ -255,9 +282,14 @@ async function playerView(root, item, i, q) {
 
   // ----- controlador do player (nativo para arquivos guardados/locais/links; iframe isolado para torrent) -----
   const blob = await M.getBlobSaved(item.id, i);
-  if (blob || item.kind === 'url' || item.kind === 'local') {
+  const isTorrent = !blob && item.kind !== 'url' && item.kind !== 'local';
+  const srvCfg = isTorrent ? await SS.available() : null;           // servidor local de streaming (opcional)
+  const srvConfigured = isTorrent && !srvCfg && !!SS.getCfg();       // configurado, mas desligado agora
+  let srvTimer = null;
+  if (blob || item.kind === 'url' || item.kind === 'local' || srvCfg) {
     const v = h('video', { controls: true, playsinline: true, preload: 'metadata' });
-    if (blob) { objUrl = URL.createObjectURL(blob); v.src = objUrl; } else v.src = f.url;
+    if (srvCfg) v.crossOrigin = 'anonymous';                          // permite o botão "print" do vídeo
+    if (blob) { objUrl = URL.createObjectURL(blob); v.src = objUrl; } else if (!srvCfg) v.src = f.url;
     v.addEventListener('loadedmetadata', () => { dur = v.duration || 0; if (startAt > 1) { try { v.currentTime = startAt; } catch { } } });
     v.addEventListener('timeupdate', () => { cur = v.currentTime || 0; paused = v.paused; });
     v.addEventListener('play', () => { paused = false; }); v.addEventListener('pause', () => { paused = true; });
@@ -266,23 +298,41 @@ async function playerView(root, item, i, q) {
     stage.append(v);
     pl = { seek: s => { v.currentTime = s; }, skip: d => { v.currentTime = Math.max(0, v.currentTime + d); }, rate: r => { v.playbackRate = r; },
       capture: async () => { try { const c = document.createElement('canvas'); c.width = v.videoWidth || 640; c.height = v.videoHeight || 360; c.getContext('2d').drawImage(v, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', 0.9); } catch { return null; } },
-      destroy() { try { v.pause(); v.removeAttribute('src'); v.load(); } catch { } if (objUrl) URL.revokeObjectURL(objUrl); } };
+      destroy() { clearInterval(srvTimer); try { v.pause(); v.removeAttribute('src'); v.load(); } catch { } if (objUrl) URL.revokeObjectURL(objUrl); } };
     status.textContent = blob ? '💾 Tocando do arquivo guardado no app.' : (item.kind === 'url' ? '🔗 Tocando do link direto.' : '');
+    if (srvCfg) {
+      status.textContent = 'Conectando ao servidor de streaming…';
+      const src = (await M.torrentBytes(item.id)) || M.itemMagnet(item);
+      const pw = peerWatch(item, true);
+      SS.prepare(srvCfg, src, t => { if (dead) return; const w = pw(t); status.textContent = w ? '⚠️ ' + w : t.peers ? `Conectado a ${t.peers} par(es); lendo a lista de arquivos…` : 'Procurando pares…'; }, () => dead)
+        .then(t => {
+          if (dead) return;
+          const file = t.files.find(x => x.i === i);
+          if (!file) { status.textContent = '⚠️ Este arquivo não está no torrent (a lista mudou?). Volte e abra “Refazer rastreio”.'; return; }
+          if (!item.metaOk) M.applyMeta(item.id, { name: t.name, files: t.files, tf: null });
+          v.src = SS.streamUrl(srvCfg, t.ih, i);
+          srvTimer = setInterval(async () => {
+            if (dead) return;
+            try { const x = await SS.info(srvCfg, t.ih); const fp = (x.files.find(y => y.i === i) || {}).progress || 0; status.textContent = `${x.peers} par(es) · ↓ ${speedTxt(x.down)} · arquivo ${Math.round(fp * 100)}% baixado (servidor de streaming)`; } catch { }
+          }, 1500);
+        })
+        .catch(e => { if (!dead) status.textContent = '⚠️ ' + (e && e.message === 'cancelado' ? '' : (e.message || e)); });
+    }
   } else {
     fr = createTorrentFrame(); stage.append(fr.el);
-    status.textContent = 'Conectando aos pares… (só pares WebRTC)';
+    status.textContent = srvConfigured ? 'Servidor de streaming desligado — usando o torrent do navegador (só pares WebRTC)…' : 'Conectando aos pares… (só pares WebRTC)';
     fr.on('meta', async m => {
       if (!item.metaOk || !(await M.torrentBytes(item.id))) { const it = await M.applyMeta(item.id, { name: m.name, files: m.files, tf: m.tf }); if (it) Object.assign(item, it); }
       status.textContent = 'Conectado. Carregando o vídeo…'; fr.send({ t: 'play', i, pos: startAt });
     });
-    fr.on('prog', p => { if (!dead) status.textContent = `${p.peers} par(es) · ↓ ${speedTxt(p.down)} · arquivo ${Math.round((p.fprog ?? p.progress) * 100)}% baixado`; });
+    const pw = peerWatch(item);
+    fr.on('prog', p => { if (dead) return; const w = pw(p); status.textContent = w && !dur ? '⚠️ ' + w : `${p.peers} par(es) · ↓ ${speedTxt(p.down)} · arquivo ${Math.round((p.fprog ?? p.progress) * 100)}% baixado`; });
     fr.on('time', m => { cur = m.cur; dur = m.dur || dur; paused = m.paused; });
     fr.on('ended', () => { M.setPos(item.id, i, dur, dur); });
     fr.on('err', m => { status.textContent = '⚠️ ' + m.msg; });
     pl = { seek: s => fr.send({ t: 'seek', s }), skip: d => fr.send({ t: 'skip', s: d }), rate: r => fr.send({ t: 'rate', v: r }),
       capture: async () => { const r = await fr.ask({ t: 'capture' }, 8000); return r && r.data; }, destroy() { fr.destroy(); } };
     const src = (await M.torrentBytes(item.id)) || M.itemMagnet(item); fr.send({ t: 'add', src });
-    setTimeout(() => { if (!dead && !dur && !cur) status.textContent = 'Ainda sem resposta dos pares. Se não aparecer nada, este torrent provavelmente não tem pares WebRTC — baixe-o num cliente comum e adicione o vídeo em “Vídeo do dispositivo”.'; }, 35000);
   }
 
   // ----- relógio: posição, tempo assistido e atualização do tempo na tela -----

@@ -1,8 +1,8 @@
 // Service worker: guarda o "casco" do app para funcionar offline. Não guarda PDFs nem o pacote privado.
-const VERSION = 'modular-med-v1.3.0';
+const VERSION = 'modular-med-v1.4.0';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/main.js', 'js/util.js', 'js/db.js', 'js/fsrs.js', 'js/data.js', 'js/store.js', 'js/planner.js', 'js/ui.js', 'js/pdf.js', 'js/practice.js', 'js/actions.js', 'js/sessions.js', 'js/richnote.js', 'js/track.js', 'js/torrent.js', 'js/media.js', 'js/icons.js', 'js/logo.js', 'js/theme.js',
+  'js/main.js', 'js/util.js', 'js/db.js', 'js/fsrs.js', 'js/data.js', 'js/store.js', 'js/planner.js', 'js/ui.js', 'js/pdf.js', 'js/practice.js', 'js/actions.js', 'js/sessions.js', 'js/richnote.js', 'js/track.js', 'js/torrent.js', 'js/media.js', 'js/icons.js', 'js/logo.js', 'js/theme.js', 'js/streamsrv.js',
   'js/views/home.js', 'js/views/plan.js', 'js/views/edital.js', 'js/views/tema.js', 'js/views/reader.js', 'js/views/flashcards.js', 'js/views/questoes.js',
   'js/views/simulados.js', 'js/views/praticar.js', 'js/views/stats.js', 'js/views/library.js', 'js/views/notes.js', 'js/views/extras.js', 'js/views/settings.js', 'js/views/revisao.js', 'js/views/midias.js',
   'data/syllabus.json', 'data/questions.json', 'data/curiosities.json', 'data/exams.json', 'data/termos.json',

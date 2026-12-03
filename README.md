@@ -1,8 +1,26 @@
-# Modular Med — residência médica, só para você (v1.3.0)
+# Modular Med — residência médica, só para você (v1.4.0)
 
 Site instalável (PWA) que funciona **sem internet** depois da primeira abertura e guarda tudo **no seu aparelho**: plano de estudo por incidência, leitor de PDF (uma página por vez), revisões espaçadas, flashcards, banco de questões, simulados, **notas estilo Word** e **Mídias** (magnet/torrent/vídeo com player e rastreio automático por doença).
 
 Esta pasta é só o **aplicativo**. Nenhum livro, título de livro, flashcard ou questão do pacote privado está aqui — esses arquivos você importa depois, só no seu aparelho.
+
+## v1.4.0 — streaming de torrent de verdade (servidor local, estilo Stremio)
+
+**Por que os torrents ficavam em 0 B:** o navegador só alcança pares WebRTC. O Stremio resolve isso rodando um pequeno **servidor de streaming no seu computador** (o site/app só mostra a tela); o Hydra Launcher é um programa de desktop com cliente de torrent próprio. O Modular Med agora faz o mesmo que o Stremio:
+
+- Programa novo, separado, **`modular-med-stream.zip`** (Node.js + WebTorrent): roda no seu computador, fala com o BitTorrent comum (TCP/UDP/DHT) e entrega o vídeo/PDF ao app por `http://127.0.0.1`, com suporte a "pular" a barra.
+- No app: **Ajustes → Servidor de streaming (opcional)** → cole o endereço que a janela do servidor mostra → *Salvar e testar*.
+- Com o servidor ligado, **magnet e .torrent** em **Mídias** passam a funcionar como no Stremio (lista de arquivos, Assistir, baixar, guardar no app, print/nota com tempo). Se ele estiver desligado, o app volta sozinho ao torrent do navegador (v1.3.x).
+- O endereço fica só no aparelho e **não entra no backup**. O servidor aceita só o próprio computador e exige uma chave.
+- **Limites:** só computador (iPhone não roda o servidor; Safari também não aceita falar com ele); o motor real de torrent não pôde ser testado contra um enxame real onde o app foi construído (a parte do app e do servidor foi testada com um motor simulado) — veja o `LEIA-ME.md` do servidor.
+- Também: nomes de arquivos longos não quebram mais no meio das palavras no celular.
+
+## v1.3.1 — torrent: diagnóstico de "0 bytes"
+
+- Se o torrent ficar **sem nenhum par por 25 s**, o app agora mostra (e **mantém na tela**) uma explicação e as saídas possíveis, em vez de ficar parado em "0 B baixados".
+- O app passou a **acrescentar trackers web (wss) públicos** a todo torrent/magnet, que são os únicos que o navegador consegue usar. Isso só ajuda quando existe algum par WebRTC no enxame; **torrents comuns (só TCP/UDP) continuam sem pares no navegador**.
+- Para assistir em streaming um torrent que não tem pares WebRTC: baixe/transmita por um cliente de torrent e use **Mídias → Vídeo do dispositivo** (arquivo) ou **Link direto de vídeo** (endereço http do arquivo).
+- Corrigido um texto "null" que aparecia em duas telas de Mídias.
 
 ## Novidades da v1.3 — identidade visual nova
 
@@ -44,7 +62,7 @@ Esta pasta é só o **aplicativo**. Nenhum livro, título de livro, flashcard ou
 ## Mídias: como funciona e limites (leia)
 
 - **Onde o torrent roda.** O cliente de torrent (WebTorrent) roda num **iframe isolado** (sandbox, sem acesso às suas notas, livros ou progresso). Por padrão ele é carregado da internet (jsDelivr). Para funcionar sem depender de CDN, baixe `webtorrent.min.js` (versão 1.9.7) e coloque em `vendor/webtorrent.min.js`; o app usa esse arquivo primeiro.
-- **Só pares WebRTC.** Um navegador não consegue falar com pares de torrent comuns (TCP/UDP). Ele só conecta a **pares WebRTC** (outros navegadores, clientes que suportam WebRTC) e a **webseeds**. Por isso, **muitos torrents não acharão nenhum par** no navegador. Quando isso acontece, baixe o vídeo num cliente comum (qBittorrent etc.) e use **Mídias → Vídeo do aparelho**: rastreio, player e notas funcionam igual.
+- **Só pares WebRTC (sem o servidor local).** Um navegador não consegue falar com pares de torrent comuns (TCP/UDP). Ele só conecta a **pares WebRTC** (outros navegadores, clientes que suportam WebRTC) e a **webseeds**. Por isso, **muitos torrents não acharão nenhum par** no navegador. Quando isso acontece, ligue o **servidor de streaming** (v1.4.0, acima) ou baixe o vídeo num cliente comum (qBittorrent etc.) e use **Mídias → Vídeo do aparelho**: rastreio, player e notas funcionam igual.
 - **Ler a lista de arquivos de um magnet** também precisa conectar a algum par. Com um arquivo **.torrent**, a lista é lida na hora, sem internet.
 - **Formatos.** O navegador toca `.mp4`, `.webm`, `.mov` (conforme o codec). `.mkv` e `.avi` frequentemente **não tocam**; use "Baixar" e abra em outro player.
 - **Memória.** Para baixar ou guardar um arquivo, o navegador o monta na memória: arquivos acima de ~800 MB podem travar o aparelho (o app avisa antes).
@@ -66,11 +84,11 @@ Medido sobre nomes de arquivo escritos à mão no estilo de cursos (160 nomes) e
 
 ```
 index.html · manifest.webmanifest · sw.js   → aplicativo e modo offline
-css/ js/ js/views/                          → código (JavaScript puro, sem build)
+css/ js/ js/views/                          → código (js/streamsrv.js = conexão com o servidor local) (JavaScript puro, sem build)
 icons/ fonts/                               → logo e ícones do app (SVG/PNG) · fontes Inter e Crimson Text (offline)
 data/                                       → edital (406 tópicos, sem livros), questões autorais, curiosidades, provas, dicionário do rastreio
 vendor/pdfjs/                               → leitor de PDF   ·   vendor/webtorrent.min.js (opcional)
 fontes/                                     → fontes das questões autorais (+ script gerador)
 ```
 
-Depois de mudar arquivos de um site já publicado, aumente `VERSION` em `sw.js` para os aparelhos atualizarem (esta versão: `modular-med-v1.3.0`).
+Depois de mudar arquivos de um site já publicado, aumente `VERSION` em `sw.js` para os aparelhos atualizarem (esta versão: `modular-med-v1.4.0`).

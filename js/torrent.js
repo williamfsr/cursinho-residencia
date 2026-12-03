@@ -7,11 +7,12 @@ const str = u8 => td.decode(u8);
 // ---------- bencode ----------
 function dec(u8, i, ctx, depth) {
   const c = u8[i];
-  if (c === 0x69) { let j = i + 1; while (u8[j] !== 0x65) j++; return [Number(str(u8.subarray(i + 1, j))), j + 1]; }
-  if (c === 0x6c) { const a = []; i++; while (u8[i] !== 0x65) { const [v, n] = dec(u8, i, ctx, depth + 1); a.push(v); i = n; } return [a, i + 1]; }
+  if (i >= u8.length || depth > 64) throw new Error('Arquivo .torrent inválido');
+  if (c === 0x69) { let j = i + 1; while (j < u8.length && u8[j] !== 0x65) j++; if (j >= u8.length) throw new Error('Arquivo .torrent inválido'); return [Number(str(u8.subarray(i + 1, j))), j + 1]; }
+  if (c === 0x6c) { const a = []; i++; while (i < u8.length && u8[i] !== 0x65) { const [v, n] = dec(u8, i, ctx, depth + 1); a.push(v); i = n; } return [a, i + 1]; }
   if (c === 0x64) {
     const o = {}; i++;
-    while (u8[i] !== 0x65) {
+    while (i < u8.length && u8[i] !== 0x65) {
       const [k, n] = dec(u8, i, ctx, depth + 1); const key = str(k);
       const [v, n2] = dec(u8, n, ctx, depth + 1);
       if (depth === 0 && key === 'info') { ctx.s = n; ctx.e = n2; }
@@ -19,7 +20,7 @@ function dec(u8, i, ctx, depth) {
     }
     return [o, i + 1];
   }
-  if (c >= 0x30 && c <= 0x39) { let j = i; while (u8[j] !== 0x3a) j++; const len = Number(str(u8.subarray(i, j))); return [u8.subarray(j + 1, j + 1 + len), j + 1 + len]; }
+  if (c >= 0x30 && c <= 0x39) { let j = i; while (j < u8.length && u8[j] !== 0x3a) j++; if (j >= u8.length) throw new Error('Arquivo .torrent inválido'); const len = Number(str(u8.subarray(i, j))); return [u8.subarray(j + 1, j + 1 + len), j + 1 + len]; }
   throw new Error('Arquivo .torrent inválido');
 }
 const hex = u8 => [...u8].map(b => b.toString(16).padStart(2, '0')).join('');
@@ -28,6 +29,9 @@ const sOf = (o, ...ks) => { for (const k of ks) if (o[k]) return str(o[k]); retu
 
 // lê um .torrent (Uint8Array) e devolve {ih, name, size, files:[{i,path,len}], trackers, ws}
 export async function parseTorrent(buf) {
+  try { return await parseTorrentRaw(buf); } catch (e) { throw /inválido/.test(String(e && e.message)) ? e : new Error('Este arquivo não parece ser um .torrent válido.'); }
+}
+async function parseTorrentRaw(buf) {
   const u8 = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
   const ctx = {}; let top;
   try { [top] = dec(u8, 0, ctx, 0); } catch { throw new Error('Este arquivo não parece ser um .torrent válido.'); }
@@ -88,6 +92,8 @@ html,body{margin:0;height:100%;background:#000;color:#cfe;font:14px system-ui,sa
 #m{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;white-space:pre-line}
 </style></head><body><video id="v" controls playsinline></video><div id="m"></div><script>
 var client=null,tor=null,cur=null,prog=null,tick=null;
+// trackers web (wss) públicos: o navegador só usa estes; sem eles um magnet só com udp/http nunca acha ninguém
+var WS=["wss://tracker.openwebtorrent.com","wss://tracker.webtorrent.dev","wss://tracker.files.fm:7073/announce"];
 var v=document.getElementById('v'),mEl=document.getElementById('m');
 function post(m){parent.postMessage(m,'*');}
 function say(t){mEl.style.display=t?'flex':'none';mEl.textContent=t||'';}
@@ -113,7 +119,7 @@ window.addEventListener('message',function(e){
     loadLib(function(){
       try{if(tor){tor.destroy();tor=null;}if(!client){client=new WebTorrent();client.on('error',function(er){post({t:'err',msg:String(er&&er.message||er)});});}
       var src=m.src; if(src&&typeof src!=='string'){try{src=new File([src],'x.torrent');}catch(er){}}
-      tor=client.add(src,{},onMeta);tor.on('error',function(er){post({t:'err',msg:String(er&&er.message||er)});});
+      tor=client.add(src,{announce:WS},onMeta);tor.on('error',function(er){post({t:'err',msg:String(er&&er.message||er)});});
       startProg();}catch(er){post({t:'err',msg:String(er&&er.message||er)});}
     });
   }else if(m.t==='play'){

@@ -5,6 +5,7 @@ import { db } from '../db.js';
 import { S, save, saveNow, EXAMS, exportBackup, importBackup, resetAll } from '../store.js';
 import { setPin } from '../main.js';
 import { header, toast, confirmDlg, btn, modal, tabs } from '../ui.js';
+import * as SS from '../streamsrv.js';
 
 // parser do formato de texto para importar questões
 export function parseQuestions(text) {
@@ -63,6 +64,23 @@ export default async function ({ root }) {
   const fs = h('input', { type: 'range', min: 0.9, max: 1.4, step: 0.05, value: S.prefs.fontScale, onInput: e => { S.prefs.fontScale = +e.target.value; document.documentElement.style.setProperty('--fs', e.target.value); save(); } });
   const qa = h('input', { type: 'checkbox', checked: !!S.prefs.quickAnswer, onChange: e => { S.prefs.quickAnswer = e.target.checked; save(); } });
   body.append(h('div', { class: 'card form' }, h('h3', null, '🎨 Aparência'), h('p', { class: 'muted small' }, 'O app sempre abre no tema claro. Você pode trocar para o escuro a qualquer momento (botão na barra lateral ou no topo).'), thHold, h('label', { style: { display: 'flex', gap: '.5rem', alignItems: 'center' } }, keepT, 'Manter o tema escolhido ao reabrir o app'), h('label', null, 'Tamanho do texto', fs), h('label', { style: { display: 'flex', gap: '.5rem', alignItems: 'center' } }, qa, 'Responder questão ao tocar na alternativa (sem botão “Responder”)')));
+
+  // ---- servidor de streaming (opcional) ----
+  const ssCfg = SS.getCfg();
+  const ssIn = h('input', { type: 'url', placeholder: 'http://127.0.0.1:11480/?k=…', 'aria-label': 'Endereço do servidor de streaming', style: { width: '100%' }, value: ssCfg ? `${ssCfg.base}/?k=${ssCfg.key}` : '' });
+  const ssStat = h('p', { class: 'muted small', role: 'status' }, '');
+  async function ssCheck() {
+    const r = await SS.ping(SS.getCfg());
+    ssStat.textContent = r.ok ? `✓ Conectado (servidor v${r.version}, motor ${r.engine}). Os torrents agora tocam por ele.` : r.reason === 'sem-config' ? 'Nenhum servidor configurado: o app usa o torrent do navegador (só acha pares WebRTC).' : '⚠️ ' + r.msg;
+  }
+  body.append(h('div', { class: 'card form' }, h('h3', null, '🧲 Servidor de streaming (opcional)'),
+    h('p', { class: 'muted small' }, 'Para assistir em streaming torrents comuns (como o Stremio faz), rode no seu computador o programa “Modular Med Stream” (pasta modular-med-stream, com LEIA-ME). Ele mostra um endereço; cole aqui. O endereço fica só neste aparelho e não vai para o backup.'),
+    ssIn,
+    h('div', { class: 'row wrap' },
+      h('button', { class: 'btn primary', onClick: async () => { try { SS.setCfg(ssIn.value); } catch (e) { ssStat.textContent = '⚠️ ' + e.message; return; } await ssCheck(); } }, 'Salvar e testar'),
+      h('button', { class: 'btn ghost', onClick: () => { SS.clearCfg(); ssIn.value = ''; ssCheck(); } }, 'Remover')),
+    ssStat));
+  ssCheck();
 
   // ---- conteúdo ----
   const packInfo = h('p', { class: 'muted' }, D.pack ? `Pacote instalado: ${D.pack.cards.length} cartões em ${D.pack.decks.length} baralhos.` : 'Nenhum pacote de flashcards instalado.');

@@ -234,10 +234,10 @@ body[data-route=leitor] #app{display:block} body[data-route=leitor] #view{paddin
 .note-prev img{max-width:100%;height:auto} .note-prev p{margin:0 0 .4rem}
 
 /* ===== Mídias (torrent / vídeo) ===== */
-.mname{font-weight:650;color:var(--ink);word-break:break-word} a.mname:hover{text-decoration:underline}
+.mname{font-weight:650;color:var(--ink);overflow-wrap:break-word;word-break:normal} a.mname:hover{text-decoration:underline}
 .mitem .mname{font-size:1.02rem}
 .mrow{padding:.5rem 0;border-top:1px solid var(--line)} .mrow:first-child{border-top:0}
-.fic{font-size:1.3rem;width:1.6rem;text-align:center} .mfn{min-width:0}
+.fic{font-size:1.3rem;width:1.6rem;text-align:center} .mfn{min-width:0} .mrow .mfn{flex:1 1 11rem;min-width:11rem}
 .tl-row{gap:.3rem;margin-top:.3rem}
 .chip.tl{padding-right:.2rem} .chip.tl a{color:inherit} .chip.tl.auto{border-style:dashed} .chip.tl.man{border-color:var(--blue);color:var(--blue)}
 .chip .x{border:0;background:transparent;color:inherit;font-size:1rem;line-height:1;padding:0 .3rem;border-radius:50%} .chip .x:hover{background:var(--card);color:var(--bad)}
